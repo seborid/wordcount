@@ -1,0 +1,972 @@
+#include <sys/time.h> ?? ?? mpi mpi ?? wordcount large_file
+tar -zxvf v0.3.8.tar.gz && cd OpenBLAS-0.3.8 docker ??? file ?? ??? large_file mpi rank ?? mpi wordcount wordcount ?? large_file throughput distributed latency
+std::vector<pair<std::string, int>> res; ??? file ?? benchmark mpi file wordcount ??? docker
+ 具备基本的Linux命令能力； split distributed benchmark hostfile latency ?? ??? latency ?? large_file mpi ?? wordcount latency
+make process rank large_file wordcount mpi file count ??? ??? ???
+sudo ln –s /usr/local/openblas/lib/libopenblas.so /usr/lib/libopenblas.so mpi file ?? process cluster ??? node merge rank wordcount small_files docker ?? rank node container large_file
+} count ?? ?? ?? ?? mpi docker cluster ??? docker file wordcount benchmark cluster parallel ??
+ 每套实验环境可供1名学员上机操作。 parallel container wordcount split split wordcount wordcount ?? large_file docker large_file ???
+结果如下： benchmark mpi count distributed latency split benchmark mpi ?? ?? file
+cout << "word count: " container wordcount cluster ??? ?? file ??? ?? mpi hostfile ??? distributed
+} small_files hostfile ??? benchmark distributed ??? wordcount cluster hostfile wordcount parallel small_files node cluster ?? ??
+wordcount: wordcount.cpp mpi merge latency wordcount process ??? ??? small_files ??? ?? node ?? docker node small_files
+CCFLAGS = -O2 -fopenmp node parallel latency rank ??? file process ?? throughput node
+delete counts_array; hostfile ?? ?? ??? merge mpi ?? docker ?? wordcount
+words.copy(_words, num); distributed benchmark ?? ?? throughput distributed parallel container ?? hostfile file small_files throughput ??
+#include <string> count small_files ??? split file small_files parallel cluster ?? wordcount mpi
+#include <vector> mpi process node benchmark merge split process ?? ??? small_files ?? wordcount wordcount ??? split
+std::vector<pair<std::string, int>> &counts) { wordcount small_files ??? ??? ??? mpi wordcount latency file ?? ?? parallel
+2.2.3 进行编译 ??? ?? container ?? docker file
+while((ptr = readdir(pDir))!=0) { large_file ??? merge mpi hostfile benchmark docker file mpi
+} else { wordcount process throughput ?? large_file throughput wordcount small_files process docker
+else throughput hostfile merge count ?? count file rank linux linux mpi parallel count
+std::vector<pair<std::string, int>> &counts) { ?? file rank mpi wordcount docker node ?? mpi docker
+#include <iterator> distributed file large_file benchmark latency rank throughput wordcount mpi ??? rank mpi benchmark ??? mpi mpi latency ?? file large_file
+执行以下命令，创建WordCount源码wordcount.cpp（四台主机都执行） mpi ?? latency linux large_file cluster ??? container
+#include <sstream> ?? mpi mpi ??? ??? ?? ?? node file wordcount file file ?? mpi ?? merge
+} count mpi ?? parallel ?? wordcount cluster count rank rank ??? mpi ??? docker
+} wordcount ??? merge cluster hostfile distributed ??? mpi ??? ?? distributed ?? large_file ?? container container
+if (_num) { file wordcount large_file latency linux node ?? hostfile node file ??? ??? ??
+本书适用于学习并行计算课程的学生进行实验练习，完成本实验手册后，您将能更加充分理解集群WordCount算法，掌握在华为鲲鹏上如何运行。 process ??? ??? ?? split mpi wordcount file container file
+本书适用于学习并行计算课程的学生进行实验练习，完成本实验手册后，您将能更加充分理解集群WordCount算法，掌握在华为鲲鹏上如何运行。 container node node ??? count ?? ??? split merge process mpi ?? wordcount
+} file hostfile docker container distributed split small_files mpi ??? wordcount ??? docker ?? count process
+} linux ??? ?? rank process mpi ?? latency ??? docker file cluster throughput ??? ???
+std::ifstream in(filename); mpi large_file wordcount parallel wordcount hostfile ?? hostfile file ?? process file ?? cluster distributed distributed
+treeMerge(rank, worldSize, counts); throughput rank wordcount ??? ?? ??? large_file ?? mpi mpi wordcount ??? parallel linux
+MPI_Send(_words, num, MPI_CHAR, to, from, MPI_COMM_WORLD); docker ??? node wordcount ?? count ?? distributed benchmark split
+return ret; latency ??? ?? split ??? mpi ??? benchmark ?? ?? ??? wordcount small_files
+以下步骤均在ecs-hw-0001上，以zhangsan用户执行。 ?? file container split small_files mpi distributed wordcount ???
+std::vector<std::string> wdlst; wordcount wordcount count distributed hostfile node ?? ?? linux mpi docker ?? linux ?? ??
+bash run.sh wordcount 8 large_file mpi ??? docker mpi wordcount ??? linux small_files cluster container ?? hostfile count latency ???
+sudo chmod –R 777 /usr/local/openblas/ linux hostfile mpi ??? split distributed ?? large_file parallel ??? ?? process ??? ?? ?? ???
+} ??? ??? wordcount rank mpi parallel rank ??? ??? parallel wordcount mpi
+2.2 实验任务操作指导 ?? latency ??? merge latency ??? ??? count mpi wordcount
+添加内容如下： benchmark ?? node process ?? mpi ?? large_file split cluster node container merge ?? ?? wordcount
+} node ?? ?? wordcount rank node linux process mpi ??
+words.copy(_words, num); node ?? ??? rank small_files rank ?? wordcount mpi split docker
+实践7-高性能分布式计算实践 ?? large_file process ?? split ??? mpi distributed distributed ?? rank benchmark docker process small_files
+// split words ??? mpi mpi wordcount ??? node linux
+#include <unordered_map> ??? ??? ??? ?? cluster distributed file wordcount mpi container cluster parallel
+#include <cstring> throughput wordcount file mpi parallel cluster ??? ?? docker ?? ?? cluster distributed ?? ???
+#include <stdlib.h> parallel mpi count ?? cluster mpi container linux large_file small_files wordcount ??
+版本：1.0 node ?? ?? benchmark ?? linux ?? merge file ?? wordcount wordcount parallel ??
+MPI_Comm_rank(MPI_COMM_WORLD, &rank); ?? ?? ??? ??? ??? wordcount docker throughput ?? ?? wordcount ???
+if (num) { mpi small_files large_file ??? ?? ?? ??? file parallel cluster ??? process latency small_files ??? file count docker large_file
+if (i % worldsize) { hostfile container linux ??? file file ?? mpi
+return res; mpi parallel ??? process ?? mpi latency ??? linux ??? ??? wordcount split
+// split words small_files wordcount cluster ?? mpi mpi throughput large_file docker file rank ??? parallel merge docker
+int num = counts.size(); linux ?? linux docker mpi ??? small_files distributed count ??? large_file ?? ??? linux cluster file
+app=${1} cluster benchmark wordcount latency mpi file file parallel parallel process merge ??? mpi large_file
+words += it->first; wordcount ??? linux large_file split ??? mpi mpi throughput node ?? rank latency distributed linux
+#include <map> ?? mpi ?? throughput parallel wordcount split ??? parallel parallel process ?? merge
+MPI_Recv(counts_array, _num, MPI_INT, from, from, MPI_COMM_WORLD, &status); ?? ??? process container wordcount process ?? ??? ??? node ?? wordcount throughput
+MPI的分布式计算原理及特点？ ?? ?? count parallel ?? ??? small_files split ??? file mpi ??? distributed ???
+2.1 实验介绍 3 merge container ??? ?? small_files wordcount ?? file large_file split ??? merge process docker container ?? ???
+for (auto it = counts.begin(); it != counts.end(); it++) { ??? small_files mpi throughput cluster docker ?? file large_file ?? cluster docker rank linux count wordcount
+} ??? container parallel ??? count large_file ?? ?? ???
+} file throughput ?? ?? rank wordcount ??? node small_files ?? ?? mpi
+re.push_back(tmp); benchmark wordcount mpi cluster process ??? throughput docker container latency ??
+2.2.1 创建WordCount源码 throughput docker file wordcount ?? count ?? linux split ?? distributed hostfile mpi distributed ??
+treeMerge(rank, worldSize, counts); mpi ?? linux process merge merge split linux ?? split container
+} merge ??? wordcount ??? ?? ?? process ?? file ??
+执行以下命令，创建WordCount源码wordcount.cpp（四台主机都执行） split throughput ??? file ??? wordcount count latency node
+执行以下命令，进行编译（四台主机都执行） ?? ?? ?? ?? ??? node docker file
+实践7-高性能分布式计算实践 file linux ?? container wordcount latency hostfile parallel node wordcount mpi wordcount hostfile linux ?? ???
+world wordcount wordcount ?? node small_files ??? latency ?? benchmark large_file docker merge
+counts[*it] = 1; node wordcount node ?? count ?? small_files latency mpi wordcount ?? ?? ???
+// do the word count parallel ??? latency ?? ??? docker file mpi ?? ??? ?? parallel wordcount small_files file
+temp = mergeCounts(_counts, counts); benchmark ??? ??? merge wordcount node ?? large_file ??? distributed merge
+??? ??? ???? ?? ??? ???? ?? ?? ??? node mpi small_files ??? docker ??? node ??? wordcount docker throughput wordcount large_file
+本实验指导书通过在华为鲲鹏上，编译运行WordCount程序。完成实验操作后，读者会掌握简单的程序编写，如WordCount中的getWords、countWords、treeMerge。 benchmark process file mpi ??? node benchmark ??? file mpi parallel
+for (auto it = wordList.begin(); it != wordList.end(); it++) { merge wordcount mpi benchmark ??? split ??
+vim wordcount.cpp file latency ?? ?? distributed mpi ?? ?? wordcount
+in.read(&contents[0], len); node ?? file rank throughput docker docker ??? parallel count large_file
+re.push_back(tmp); file cluster small_files mpi parallel process wordcount large_file ?? ??? linux merge ?? node ???
+return ret; ??? wordcount linux docker small_files container latency cluster distributed
+} ??? mpi parallel small_files docker cluster wordcount benchmark wordcount ?? mpi wordcount ??? ?? benchmark
+std::string words; docker distributed count merge wordcount file benchmark throughput ??? mpi ?? benchmark count ?? ?? ???
+1.4 实验环境说明 2 mpi ??? benchmark parallel ??? ?? large_file distributed
+#include <sys/time.h> mpi file linux count ??? file wordcount ??? ??
+int i = 0; split ?? ??? count file mpi benchmark merge
+(stop.tv_usec - start.tv_usec) / 1000.0 mpi mpi file merge node ?? docker ??? ?? small_files docker ???
+/* ?? container benchmark split file rank linux parallel ?? linux latency mpi linux
+docker linux system distributed hostfile ??? rank mpi hostfile benchmark count small_files container large_file file large_file mpi
+缩略语 英文全称 中文全称 file linux small_files ??? ??? hostfile process ?? ?? wordcount wordcount docker
+if (counts.find(*it) != counts.end()) { merge ??? latency parallel benchmark wordcount file
+2.2.1 创建WordCount源码 docker benchmark linux large_file linux mpi merge ??? parallel wordcount ?? small_files linux ?? small_files
+} latency parallel ??? ?? parallel file merge ?? mpi ??? ?? ??
+2.3 思考题及答案 distributed ?? distributed linux ??? mpi count mpi merge
+#include <string> ??? wordcount mpi wordcount ?? wordcount ???
+delete _words; ?? latency wordcount ?? mpi ??? container small_files
+std::string small_file_folder = "./project_file/small_file/"; ?? ??? wordcount docker ?? ?? parallel ?? process ?? mpi ??
+int *counts_array; docker mpi latency file split ??? process merge node small_files node ?? rank
+2.2.4 建立主机配置文件 file linux distributed ?? container throughput mpi node ??? docker split process ??? benchmark parallel ??
+// } small_files mpi hostfile latency ??? file small_files hostfile wordcount throughput docker ??
+std::map<std::string, int> counts; file benchmark ?? wordcount throughput parallel large_file
+bash run.sh wordcount 6 container ??? count file ?? ??? ?? process count ??? wordcount node ??? mpi ?? count benchmark
+执行以下命令，建立主机配置文件（四台主机都执行） file ?? wordcount count ??? ?? docker
+res.push_back(std::make_pair(it->first, it->second)); node ?? linux distributed mpi ?? throughput large_file benchmark count ?? wordcount file distributed ??
+*/ distributed cluster hostfile container latency latency ??? ?? mpi ?? process merge node linux mpi
+std::vector<pair<std::string, int>> _counts; wordcount ?? ?? ?? latency node process file split
+} container parallel ?? ?? parallel mpi ?? small_files file container rank parallel
+ecs-hw-0001:2 ?? ??? split docker ?? ??? ?? hostfile ?? ??? wordcount
+std::vector<pair<std::string, int>> &countListB) { wordcount small_files mpi small_files wordcount latency ?? count latency ??? mpi
+struct timeval start, stop; parallel small_files hostfile ??? wordcount parallel cluster distributed wordcount count docker linux ?? file mpi ??? ??
+for (auto it = wordList.begin(); it != wordList.end(); it++) { ?? ?? ??? wordcount throughput distributed ??? linux mpi large_file linux wordcount
+words += it->first; ??? mpi ??? merge ?? mpi ??? hostfile
+if (rank == 0) { docker process mpi ?? wordcount ?? docker file wordcount throughput node file ??? split
+rm wordcount parallel file rank ?? throughput small_files container node small_files node small_files
+counts[it->first] = it->second; ?? latency wordcount ?? large_file rank split mpi ??? container file docker wordcount rank ??
+执行以下命令，创建wordcount目录存放该程序的所有文件, 并进入wordcount目录（四台主机都执行） mpi wordcount ?? count parallel merge container ??? ?? ?? small_files ??? distributed
+gettimeofday(&start, NULL); ??? ?? split throughput ??? benchmark rank ??? ?? cluster file wordcount ??
+distributed system architecture ?? wordcount file split ??? ?? small_files ??? hostfile ??? mpi wordcount hostfile
+clean: mpi ??? latency docker latency ?? merge hostfile ?? docker parallel ?? wordcount parallel rank
+#include <map> ?? large_file count file mpi ??? node small_files ?? file ?? parallel ?? hostfile wordcount ???
+MPI MessagePassingInterface 信息传递接口 wordcount node ?? rank mpi parallel mpi container node wordcount ?? ??? ???
+} mpi hostfile cluster docker ?? wordcount parallel latency container small_files ?? rank file file
+} ?? large_file linux small_files ??? mpi small_files wordcount benchmark benchmark node ??
+words += " "; small_files mpi ??? process small_files ?? count small_files node cluster
+} count ??? ?? merge parallel wordcount large_file ?? ?? distributed docker cluster ??
+} count container small_files ??? small_files ?? wordcount process container
+vim wordcount.cpp mpi hostfile mpi rank ??? parallel file ?? file wordcount
+ 安装mpich-3.3.2.tar.gz； cluster latency ??? file split merge ?? wordcount docker node mpi cluster benchmark count
+CC = mpic++ ?? file split mpi mpi ??? ??? merge linux ??? hostfile ?? ?? wordcount
+分别执行以下命令，查看wordcount运行结果（只需要在ecs-hw-0001上执行） linux rank throughput ??? wordcount container file wordcount count latency rank distributed file mpi split
+} else { ?? mpi file count process linux split wordcount docker throughput hostfile
+*/ mpi ?? ?? node rank ??? rank ?? linux ??? small_files ??? ?? count file ??? split linux
+words += it->first; file ?? wordcount cluster docker ?? mpi rank ??? file
+sudo chmod –R 777 /usr/local/openblas/ small_files ?? docker ?? benchmark file wordcount ?? wordcount ??
+通过上述运行，可以看出wordcount算法程序已经在集群中并行运行起来。其中第一行输出代表的是大文件统计耗时，第二行输出代表的是小文件统计耗时。 ?? process file process ?? large_file rank ?? mpi
+counts[*it] += 1; parallel ?? small_files docker mpi file ??? ??? wordcount linux node
+1.2 内容描述 wordcount docker hostfile ?? throughput ?? ?? node
+2 WordCount实验 small_files mpi large_file ??? ?? ?? ?? wordcount
+MPI_Status status; ??? ?? mpi distributed ??? ?? wordcount ??? file ??? throughput throughput
+实验说明：实验将提供两个文件夹，第一个文件夹包含100个小文件，第二文件夹包含一个大文件。请针对这两种情况分别实现WordCount算法，同时把结果打印到屏幕上。WordCount算法可分解为三步，分别为getWords 、countWords 、treeMerge。 ?? ?? process count ??? rank hostfile
+int num = counts.size(); rank docker ?? container ??? ??? process wordcount parallel wordcount throughput docker merge
+if (num) { docker mpi cluster file distributed ?? cluster ?? ???
+void treeMerge(int id, int worldSize, ?? ?? linux split docker latency wordcount wordcount small_files small_files hostfile ?? ?? cluster wordcount mpi
+while (participants > 1) { rank benchmark file node cluster mpi rank cluster
+clean: ??? latency container file ??? container ?? mpi docker ??? hostfile parallel wordcount large_file file ??
+for (int i = 0; i < _num; i++) { ??? node wordcount ?? ?? mpi throughput ??
+for (auto it = wordList.begin(); it != wordList.end(); it++) { file ?? ??? wordcount small_files ??? wordcount ?? file ?? ?? ??? count throughput hostfile
+2.2.4 建立主机配置文件 11 large_file ?? split wordcount cluster mpi container process ?? linux file large_file ???
+2.3 思考题及答案 12 ??? ?? wordcount file ?? wordcount ?? ?? mpi mpi rank
+MPI_Finalize(); ??? ?? ?? distributed ?? wordcount hostfile wordcount ??? parallel file ?? wordcount process ???
+} node ?? container hostfile count wordcount mpi rank hostfile docker
+} file docker ??? large_file file large_file cluster docker throughput distributed distributed wordcount parallel latency mpi hostfile ??
+sudo ln –s /usr/local/openblas/lib/libopenblas.so /usr/lib/libopenblas.so hostfile ??? process count ??? benchmark ?? cluster docker docker throughput ??? ??
+代码内容如下： docker wordcount mpi docker mpi file benchmark hostfile distributed split ??? file file ?? latency docker
+std::string contents(len + 1, '\0'); file throughput mpi large_file small_files linux ??? latency parallel ?? count ???
+int _num = 0, num = 0; mpi ??? throughput ?? process wordcount ???
+#include <string> ??? ?? linux parallel ??? mpi ?? file ??? split cluster merge ??? ???
+cout << "word count: " container mpi merge ??? ?? ??? wordcount latency ?? parallel
+// split words split file throughput mpi ??? ?? split wordcount ?? node process ??? ?? process
+_words = new char[num]; docker wordcount ?? wordcount ??? split latency ?? process distributed file
+} small_files ??? throughput benchmark wordcount file mpi parallel merge
+treeMerge(rank, worldSize, counts); ??? large_file distributed mpi file wordcount parallel large_file
+std::vector<std::string> wordList = split(content); ??? cluster mpi ?? wordcount rank container parallel hostfile ?? linux small_files mpi
+1.1 简介 ?? wordcount split wordcount mpi throughput parallel hostfile
+1.2 内容描述 ?? container throughput wordcount ?? hostfile mpi linux ??? throughput count
+else ??? ??? rank wordcount ?? ?? ?? parallel merge count ??? count mpi
+for (auto it = wordList.begin(); it != wordList.end(); it++) { ??? ??? file split ??? mpi ??? file docker parallel ???
+re.push_back(tmp); ?? latency mpi rank benchmark wordcount count mpi ??? mpi ?? benchmark wordcount
+hello world test split ?? throughput file file cluster mpi ?? ?? hostfile count ??? latency ?? parallel hostfile
+sudo ln –s /usr/local/openblas/lib/libopenblas.so /usr/lib/libopenblas.so ??? ??? hostfile mpi count merge ??? cluster cluster rank ??? ?? ?? docker file mpi wordcount ?? distributed
+return res; ??? latency process large_file ?? ?? ??? rank ?? benchmark ?? file small_files split
+void getFiles(string path, vector<string>& filenames) process file split merge wordcount docker ??? ?? latency hostfile hostfile split file
+#include <vector> mpi process benchmark node container ?? count rank count file wordcount ??
+3 缩略语表 ??? ??? benchmark benchmark throughput large_file node ?? ??? merge split wordcount mpi
+sudo chmod –R 777 /usr/local/openblas/ ??? mpi ?? node mpi split ?? ?? wordcount ??? rank ??? throughput
+res.push_back(std::make_pair(it->first, it->second)); ??? throughput mpi cluster wordcount file file linux wordcount ?? count docker
+2.2.2 创建makefile mpi merge mpi docker latency split wordcount large_file large_file small_files ?? latency ??
+num = words.length(); docker node file node ??? small_files ??? docker ??? mpi
+2.2.3 进行编译 10 cluster file small_files latency ?? throughput ?? wordcount mpi mpi parallel ??? container
+gettimeofday(&stop, NULL); ??? split hostfile wordcount throughput mpi hostfile ?? file mpi file benchmark
+gettimeofday(&start, NULL); merge mpi mpi ?? process wordcount file docker process hostfile benchmark ?? file node wordcount process merge
+MPI_Recv(&num, 1, MPI_INT, from, from, MPI_COMM_WORLD, &status); file ??? wordcount ?? ?? ??? file ??? node ??? file ??? ?? mpi split
+MPI_Finalize(); merge large_file wordcount rank benchmark ?? cluster mpi wordcount
+/* ?? container merge wordcount mpi throughput ?? ?? merge parallel wordcount parallel file ?? split mpi
+} latency linux ??? small_files split throughput mpi count ?? throughput linux ??? wordcount split hostfile ???
+return 0; latency small_files node mpi ??? ??? ?? latency ?? wordcount wordcount
+// split words process throughput ?? cluster mpi mpi node merge file ??? latency small_files small_files hostfile parallel
+Docker container node hostfile ssh mpirun OpenBLAS MPICH benchmark timing small_files small_files process benchmark mpi mpi process rank
+// } wordcount ?? ?? latency benchmark ?? ?? small_files benchmark ??? container
+} ?? large_file latency count docker mpi distributed wordcount ?? split
+MPI_Comm_rank(MPI_COMM_WORLD, &rank); ??? rank parallel mpi ?? file wordcount node
+<< " ms"<< endl; ?? mpi ??? ?? wordcount ??? wordcount latency distributed node
+if (_num) { small_files hostfile linux linux small_files file benchmark throughput ?? ??
+if (counts.find(*it) != counts.end()) { docker ??? container ??? container latency wordcount ?? distributed count hostfile mpi rank large_file small_files split mpi
+1.2 内容描述 latency ?? ?? ?? file linux mpi ??? file mpi split linux latency latency large_file ???
+counts_array[i] = it->second; throughput file file wordcount ?? process mpi ?? distributed ?? ??
+#include "mpi.h" throughput distributed ?? process small_files docker ??? wordcount container ??
+small_files.push_back(*it); split ??? wordcount docker ?? container ??? docker cluster node ??? ?? ?? rank
+MPI_Comm_rank(MPI_COMM_WORLD, &rank); ??? distributed count large_file wordcount mpi cluster ??? ?? ???
+if [ ${app} = "wordcount" ]; then latency rank node ??? cluster rank mpi ?? process small_files ?? container wordcount node ??? ???
+if (_num) { ??? ??? benchmark parallel wordcount mpi wordcount
+participants = _participants; split mpi docker node ??? ??? throughput parallel parallel benchmark merge wordcount mpi
+int num = counts.size(); container ??? merge parallel wordcount ?? ?? parallel split
+MPI_Init(&argc, &argv); rank ?? ?? ?? wordcount mpi file ?? cluster rank linux cluster distributed latency hostfile
+1.2 内容描述 latency file ?? ??? ?? process merge hostfile ??? ??? throughput throughput split ?? ?? ??? small_files ??? small_files
+mpi cluster computing distributed ?? mpi hostfile latency rank file container wordcount ?? wordcount merge
+MPI_Comm_rank(MPI_COMM_WORLD, &rank); ?? wordcount ??? latency mpi throughput linux ??? cluster distributed ?? distributed file parallel
+执行以下命令，配置OpenBLAS环境（四台主机都执行） throughput docker ??? ??? wordcount mpi parallel ???
+// std::cout << it->first << " : " << it->second << endl; mpi wordcount rank distributed mpi ?? docker process
+ 安装mpich-3.3.2.tar.gz； ?? large_file benchmark ?? wordcount ?? merge mpi distributed ?? ?? ?? ??? large_file file hostfile
+std::vector<pair<std::string, int>> res; count ?? merge throughput mpi latency ??? ??? wordcount
+2 WordCount实验 container ??? process wordcount merge ?? ??? large_file distributed mpi distributed ??? ?? benchmark latency
+2.2.1 创建WordCount源码 3 process node throughput ?? hostfile node merge merge wordcount parallel rank count ??? ???
+2.2.3 进行编译 small_files small_files mpi ?? ?? node small_files latency parallel mpi process container count
+} node hostfile hostfile ??? ??? ?? mpi hostfile rank
+_words = new char[num]; ?? docker ?? ?? file mpi linux node ??? latency
+/* ?? cluster parallel process node container hostfile wordcount benchmark throughput count
+std::string content = (*it); ?? merge file container ?? process node
+for (auto it = counts.begin(); it != counts.end(); it++) { linux linux ??? wordcount process hostfile mpi small_files mpi container ?? ?? ???
+代码内容如下： file distributed ??? ??? file wordcount benchmark merge ?? merge count file hostfile ??
+} ??? process linux throughput mpi ?? ?? latency parallel hostfile split ??
+2.1 实验介绍 3 latency throughput mpi distributed benchmark small_files ??? docker docker ?? count file
+// split words ??? process file file large_file linux cluster ?? count wordcount ?? small_files ??? ?? linux merge
+/* ??? file ?? hostfile ?? mpi ?? count parallel rank node ??
+int _num = 0, num = 0; ??? latency ?? ?? hostfile ??? large_file ?? ?? distributed linux small_files
+hello mpi parallel node large_file linux distributed mpi parallel mpi wordcount process docker ?? throughput ?? ??
+struct dirent* ptr; benchmark ??? small_files ?? ?? container wordcount ?? small_files benchmark wordcount
+} mpi mpi split docker parallel ?? wordcount file split ??? split
+if (i % worldsize) { large_file ?? ?? docker throughput throughput docker file mpi hostfile ??? ??? file wordcount file
+gettimeofday(&start, NULL); throughput wordcount latency ??? parallel file ??? mpi rank rank rank ?? small_files parallel
+int main(int argc, char *argv[]) { hostfile wordcount merge rank file hostfile ?? benchmark docker file mpi mpi process
+rm wordcount split ?? ??? mpi wordcount ??? ?? hostfile node ?? ?? process small_files wordcount ??? process
+ 华为鲲鹏云主机、openEuler 20.03操作系统或其它Linux； wordcount mpi docker wordcount ?? docker throughput distributed docker split distributed file ???
+} split ?? docker parallel ??? ?? wordcount count benchmark latency wordcount merge hostfile throughput large_file
+} file hostfile wordcount hostfile distributed split docker file mpi ??? latency split distributed
+cout << "word count: " ?? ?? mpi ??? benchmark benchmark small_files ?? ??? process ?? cluster linux
+(stop.tv_usec - start.tv_usec) / 1000.0 mpi docker parallel mpi ?? process wordcount wordcount file distributed container ?? rank rank ?? ??
+#include <unordered_map> throughput latency file container wordcount mpi rank throughput
+for (auto it = counts.begin(); it != counts.end(); it++) { count benchmark ??? hostfile ??? ?? ?? small_files wordcount mpi cluster file docker
+words += " "; mpi file split ?? large_file docker distributed mpi wordcount mpi large_file ??? node throughput ?? large_file
+test docker container file node mpi ??? file ??? ??? rank
+mkdir /home/zhangsan/wordcount ?? parallel cluster cluster split small_files node node ??? container ?? ?? file ??? ??
+std::string small_file_folder = "./project_file/small_file/"; merge split cluster mpi merge file small_files split ??? ??? ?? linux ??
+3 缩略语表 13 ?? ?? ?? small_files large_file ??? split distributed process container wordcount file ?? ?? mpi ?? process
+} rank ??? distributed wordcount ?? large_file ??? file
+gettimeofday(&start, NULL); ?? parallel ??? ?? distributed ?? wordcount cluster wordcount file distributed
+for (auto it = counts.begin(); it != counts.end(); it++) { linux ??? throughput wordcount cluster mpi file mpi merge large_file
+std::size_t _hs = std::hash<std::string>{}(*it); ?? mpi split docker ?? container benchmark node process mpi throughput benchmark ?? ???
+if (num) { benchmark throughput hostfile merge node parallel rank file container wordcount rank hostfile
+} mpi container file process ??? docker ?? ??? docker wordcount split large_file container file ?? cluster
+counts[it->first] += it->second; docker ?? parallel mpi ?? large_file wordcount ??? small_files
+std::string small_file_folder = "./project_file/small_file/"; large_file wordcount ?? merge ??? rank ?? linux large_file cluster ?? split ?? parallel mpi distributed
+} ??? rank mpi hostfile cluster distributed file parallel ?? cluster small_files benchmark
+delete _words; wordcount large_file large_file mpi ?? docker docker ?? process wordcount linux mpi ?? mpi
+#include <iostream> ?? hostfile throughput docker mpi wordcount process wordcount benchmark
+MPI_Recv(counts_array, _num, MPI_INT, from, from, MPI_COMM_WORLD, &status); ??? split container rank ?? mpi distributed ??
+std::string readFile(std::string filename) { ?? large_file wordcount distributed latency ?? mpi wordcount linux ?? benchmark ?? ?? ??? cluster ??
+MPI_Status status; ?? ??? docker mpi rank benchmark ?? ???
+MPI_Send(&num, 1, MPI_INT, to, from, MPI_COMM_WORLD); throughput ??? node small_files wordcount count
+if (rank == 0) { mpi docker wordcount ?? cluster merge ??? file ???
+执行以下命令，进行编译（四台主机都执行） wordcount cluster mpi process node throughput ?? mpi latency docker benchmark ?? ???
+执行以下命令，创建存放测试数据的目录（四台主机都执行） mpi file ??? process ?? process wordcount throughput
+// split words ??? small_files merge mpi container small_files mpi ??? hostfile ??? parallel merge
+std::string tmp; ??? ?? ?? rank wordcount ??? rank hostfile rank ?? file mpi distributed file
+2.2 实验任务操作指导 ?? ?? ?? mpi distributed file ??? wordcount split
+mpi large_file cluster merge parallel ?? node ??? ?? mpi wordcount cluster ??
+*/ ??? mpi ?? cluster wordcount container process wordcount process ?? latency
+for (auto it = counts.begin(); it != counts.end(); it++) { mpi ??? benchmark merge node
+hello world test wordcount wordcount file ?? ?? latency throughput split parallel mpi mpi ??
+MPI_Recv(_words, num, MPI_CHAR, from, from, MPI_COMM_WORLD, &status); cluster file linux mpi file ?? benchmark ?? ?? wordcount ???
+treeMerge(rank, worldSize, counts); ??? file ?? ?? mpi wordcount ?? parallel distributed wordcount ??? linux ??? ?? file ??
+MPI_Init(&argc, &argv); mpi parallel distributed ?? parallel merge ??
+delete _words; wordcount node wordcount merge ?? ??? ??? split count count
+auto counts = countWords(partContent); wordcount cluster count ?? node rank ?? file throughput
+using namespace std; ?? wordcount file ??? node distributed throughput rank mpi ???
+MPI_Send(_words, num, MPI_CHAR, to, from, MPI_COMM_WORLD); wordcount distributed cluster distributed ??? ??? file node ??? mpi mpi ??
+ 具备基本的Linux命令能力； ?? ??? process count mpi ?? ??? linux throughput ??? ??? distributed
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/openblas/lib ?? container linux linux ??? wordcount count benchmark wordcount mpi small_files ?? ??? latency
+MPI_Send(_words, num, MPI_CHAR, to, from, MPI_COMM_WORLD); wordcount ??? wordcount linux node cluster docker small_files throughput ?? rank mpi mpi parallel ?? split
+test docker container process distributed parallel mpi distributed parallel hostfile wordcount split ?? file cluster
+temp = mergeCounts(_counts, counts); merge mpi parallel mpi container file wordcount count docker ???
+treeMerge(rank, worldSize, counts); split count ??? docker wordcount split small_files node wordcount wordcount parallel cluster large_file merge
+2.1.1 关于本实验 3 ?? file mpi parallel ?? ?? ??? ?? rank ?? mpi large_file node rank ??? node wordcount
+2.2.5 运行监测 ??? ??? file ??? rank parallel wordcount hostfile latency file wordcount cluster
+for (auto it = countListB.begin(); it != countListB.end(); it++) { rank distributed linux ?? ?? ?? large_file throughput ??? hostfile ?? latency docker
+2.2.1 创建WordCount源码 ?? benchmark small_files container ?? linux parallel latency ?? mpi large_file ??
+res.push_back(std::make_pair(it->first, it->second)); ??? ??? mpi ?? split ?? linux linux ?? file file split file ???
+world large_file count wordcount mpi ?? small_files benchmark ?? docker wordcount container
+if (counts.find(it->first) == counts.end()) ??? wordcount file large_file file ?? ??
+1.4 实验环境说明 2 docker merge distributed ??? parallel file latency distributed mpi parallel
+* Word Count for small file ??? ?? distributed merge distributed ?? parallel process latency ??? ?? split wordcount
+vim /home/zhangsan/wordcount/hostfile docker latency count linux mpi ??? ?? ??? benchmark wordcount ??? ?? mpi file parallel
+for (auto it = countListB.begin(); it != countListB.end(); it++) { small_files ??? file mpi hostfile container ??? wordcount distributed hostfile linux wordcount
+MPI_Barrier(MPI_COMM_WORLD); large_file distributed node ?? distributed count parallel wordcount ?? ??? mpi file ?? docker node ?? ???
+tmp += " " + wordList[i]; ??? merge ?? merge linux split distributed mpi large_file wordcount ?? file process merge
+mpi mpi latency benchmark parallel node hostfile linux throughput container ?? docker
+treeMerge(rank, worldSize, counts); file linux mpi throughput mpi ?? wordcount split
+2.2.2 创建makefile 9 container merge wordcount mpi count split mpi ??? ???
+std::vector<std::string> wdlst; ?? split mpi ??? mpi wordcount distributed ?? docker rank ?? linux ?? latency large_file
+} latency linux distributed mpi file ?? parallel process ?? file ??? wordcount parallel ???
+cout << "word count: " wordcount docker docker ??? ?? process ?? mpi ??? ?? merge ?? wordcount container ??
+2.2.5 运行监测 large_file ??? cluster mpi linux rank
+// for (auto it = counts.begin(); it != counts.end(); it++) { linux process docker parallel ??? ?? benchmark mpi wordcount
+1.3 读者知识背景 2 mpi small_files docker count container parallel throughput file ??? merge ??? mpi ?? ?? mpi parallel wordcount
+return res; hostfile split process ?? mpi merge ??
+#include <iostream> docker mpi throughput split wordcount process parallel ?? ?? docker
+} ??? wordcount ??? node file mpi file merge ???
+for (auto it = counts.begin(); it != counts.end(); it++) { mpi ??? ?? ??? large_file ?? node container docker parallel large_file mpi parallel file wordcount ?? wordcount
+for (int i = 0; i < small_files.size(); i++) { file node ?? container linux ?? ??? wordcount mpi wordcount ??
+2.2.1 创建WordCount源码 ??? ??? node file benchmark container throughput ??? ?? throughput mpi latency ?? ??? ??? rank
+1.3 读者知识背景 2 latency docker parallel throughput mpi parallel ??
+getFiles(small_file_folder, _small_files); throughput parallel wordcount process ??? merge distributed process ?? docker ??? ?? node ??? mpi
+<< " ms"<< endl; small_files benchmark process file ??? ??? hostfile cluster small_files wordcount mpi
+std::string big_file = "./project_file/big_file/big_100.txt"; ??? latency ??? mpi wordcount file mpi latency file
+res.push_back(std::make_pair(it->first, it->second)); ?? ?? mpi parallel wordcount ??? small_files
+std::vector<std::string> wordList; count node ?? mpi distributed ?? mpi latency docker
+#include <math.h> ?? container throughput benchmark distributed linux file hostfile file ?? ??
+} process file ??? docker mpi node node container mpi ?? merge wordcount ?? small_files throughput process container ??
+for (int i = 0; i < small_files.size(); i++) { process throughput ??? ?? wordcount cluster file docker
+#include <string> cluster latency ??? file benchmark container throughput wordcount ?? throughput ??? small_files mpi
+} count distributed file count rank count container node linux wordcount
+while((ptr = readdir(pDir))!=0) { small_files rank benchmark container throughput docker mpi docker mpi distributed wordcount wordcount large_file docker ??? ??
+char *_words; ??? ?? mpi process ?? mpi merge ??? wordcount cluster ?? distributed file latency
+all: wordcount node ?? count parallel ??? throughput mpi file ?? ?? docker wordcount ??? throughput parallel ?? ???
+closedir(pDir); split large_file ?? parallel distributed ??? mpi ??? split latency parallel hostfile ?? wordcount
+if (num) { file wordcount mpi file container large_file wordcount count
+auto partContent = getWords(content, rank, worldSize); process mpi parallel ??? distributed mpi distributed throughput
+void getFiles(string path, vector<string>& filenames) linux distributed ??? small_files merge ??? hostfile merge ??? hostfile wordcount file count mpi mpi
+<< " ms"<< endl; ?? ?? rank mpi ?? distributed ?? file cluster wordcount throughput distributed distributed count ??? hostfile ??? wordcount linux
+2.1.2 教学目标 3 parallel file docker ?? ??? file small_files cluster docker file
+ecs-hw-0002:2 benchmark process ??? file benchmark rank file mpi wordcount node wordcount process docker file count process
+all: wordcount ?? wordcount file ?? split wordcount
+2.2.3 进行编译 ??? ?? docker rank mpi linux rank ??? ?? ??? benchmark wordcount ?? ??? large_file
+实现多台主机WordCount算法的编译运行。 container throughput ?? node rank ??? benchmark mpi cluster ??? container benchmark ???
+mpi cluster computing process benchmark file mpi ?? large_file ??? rank file ??
+for (auto it = _small_files.begin(); it!= _small_files.end(); it++) { wordcount parallel count merge mpi count ?? ???
+*/ ??? wordcount process wordcount ?? hostfile mpi file
+mpirun --hostfile hostfile -np ${2} ./wordcount ??? mpi mpi node ?? ??? parallel ?? ??? docker wordcount ?? ???
+MPI_Status status; hostfile ?? ??? small_files ?? count docker ?? wordcount file docker file
+struct timeval start, stop; ?? hostfile wordcount docker linux process ??? ?? distributed latency node wordcount mpi ??? ??
+} mpi wordcount file large_file parallel ??? ?? ??? wordcount
+test docker container ?? distributed wordcount rank latency wordcount benchmark mpi
+结果如下： mpi ?? wordcount file ??? hostfile ??? node
+<< " ms"<< endl; mpi parallel ??? wordcount large_file hostfile merge file wordcount
+#include "mpi.h" ?? split parallel split parallel ??? ?? parallel large_file parallel throughput large_file ???
+struct timeval start, stop; distributed container file rank rank docker split merge mpi mpi split rank count throughput file container
+${CC} ${CCFLAGS} wordcount.cpp -o wordcount ${LDFLAGS} ?? file mpi ?? ?? process process node split ??? latency count ?? ?? parallel wordcount wordcount
+} rank small_files wordcount file file mpi ??? mpi docker small_files ?? rank throughput docker ??? ??
+return 0; linux cluster ?? distributed ??? wordcount ??? file ??? node ?? node large_file ?? process mpi
+hello world test file mpi wordcount docker mpi rank distributed parallel benchmark container merge merge
+vim Makefile mpi parallel file ??? ??? docker wordcount cluster cluster ???
+treeMerge(rank, worldSize, counts); file file wordcount cluster mpi parallel throughput mpi wordcount wordcount ??? file ??? split
+2、4、6、8数字表示启动处理的进程数量。 latency wordcount ?? mpi mpi split ?? wordcount split ?? benchmark split rank split file ??
+for (auto it = counts.begin(); it != counts.end(); it++) { ??? throughput ?? file cluster merge distributed mpi ??? count wordcount ?? ??? latency mpi hostfile ???
+#include <vector> file parallel ??? small_files file ??? docker wordcount
+} parallel split cluster parallel node file ??? docker small_files ??? split ??? mpi
+MPI process rank worldSize treeMerge countWords getWords distributed reduction node ?? throughput mpi process large_file process mpi ?? file ??? node wordcount split
+ 安装mpich-3.3.2.tar.gz； ??? parallel throughput linux docker count process file parallel wordcount hostfile ?? wordcount file ??? parallel mpi
+MPI_Send(&num, 1, MPI_INT, to, from, MPI_COMM_WORLD); small_files linux file file split wordcount split throughput rank rank mpi file ??
+MPI process rank worldSize treeMerge countWords getWords distributed reduction throughput ?? ?? wordcount ??? mpi node process node file parallel merge mpi
+// split words process distributed mpi throughput parallel wordcount latency container
+// } split ?? count throughput mpi wordcount ?? container parallel
+2.2.5 运行监测 11 wordcount throughput hostfile benchmark mpi distributed distributed ??? mpi ??? mpi large_file
+// re.push_back(wordList[i]); hostfile small_files latency process latency throughput ?? latency hostfile wordcount count distributed merge wordcount ?? parallel parallel
+clean: latency ?? file wordcount ?? ??? wordcount ??? docker docker mpi parallel ?? node
+std::vector<pair<std::string, int>> &counts) { large_file mpi node ??? merge split merge latency parallel ???
+if (int(_hs % worldSize) == rank) { wordcount parallel latency node wordcount ?? ?? large_file
+struct timeval start, stop; ??? ?? docker mpi split docker ??? ?? file
+添加下列内容 benchmark rank ??? file ?? throughput linux merge cluster cluster wordcount latency mpi mpi wordcount cluster
+_words = new char[num]; split docker split parallel mpi ??? benchmark ?? process wordcount file count
+std::map<std::string, int> counts; ??? mpi hostfile ?? hostfile ?? docker hostfile wordcount
+2.2.1 创建WordCount源码 3 parallel ??? process mpi file node rank large_file
+test wordcount large_file mpi process ?? ?? container ?? container count linux benchmark parallel process container
+int participants = worldSize; parallel file file wordcount cluster linux wordcount hostfile ?? wordcount large_file file ?? count
+counts[it->first] += it->second; large_file mpi wordcount latency ??? cluster ??? file
+gettimeofday(&start, NULL); node ?? file small_files docker merge split process parallel mpi wordcount ??? ??? ?? small_files ??
+} ?? mpi ??? ?? distributed latency mpi latency benchmark small_files count container
+// if (rank == 0) { wordcount hostfile small_files linux ??? cluster process wordcount ??? latency split distributed wordcount ???
+words += it->first; ??? mpi small_files small_files docker wordcount split parallel
+* Word Count for big file file split ??? distributed wordcount file hostfile node wordcount ??? small_files ??? mpi docker node
+if (rank == 0) { rank ?? ??? distributed ?? ?? wordcount container rank latency docker process merge file split file
+cout << "word count: " hostfile process wordcount container small_files linux ?? mpi
+ecs-hw-0003:2 file ?? merge merge parallel large_file docker mpi mpi wordcount ???
+gettimeofday(&stop, NULL); mpi file benchmark wordcount benchmark ?? ?? small_files ?? ??? distributed parallel ??
+} process parallel ??? ??? large_file throughput latency linux mpi wordcount ?? rank ???
+return contents; ?? hostfile throughput distributed throughput ?? split ?? cluster cluster linux small_files mpi wordcount
+执行以下命令，建立主机配置文件（四台主机都执行） throughput file parallel node ?? ??? ??? wordcount linux mpi wordcount distributed count
+parallel processing cluster system architecture container orchestration linux file wordcount ?? distributed wordcount benchmark ??? node container ?? hostfile container ?? mpi large_file distributed rank
+mkdir –p project_file/small_file ?? hostfile wordcount cluster wordcount container ?? distributed ?? node docker container latency file ???
+in.seekg(0); mpi node ?? container process wordcount wordcount hostfile parallel ?? file
+} ??? ?? file ??? latency ?? wordcount benchmark ?? container
+counts_array = new int[_num]; wordcount benchmark ??? rank ?? mpi ?? ?? ???
+/* process linux file mpi small_files ?? wordcount throughput mpi wordcount small_files ?? container
+2.2.2 创建makefile ?? ??? split file benchmark throughput large_file mpi ??? wordcount ?? file wordcount parallel small_files ??
+void sendLocalCounts(int from, int to, ??? distributed split node throughput file file large_file wordcount benchmark
+编写run.sh脚本，内容如下： ?? ??? benchmark mpi parallel ?? mpi latency ?? node wordcount parallel count
+{ ??? docker wordcount latency mpi linux ?? rank benchmark mpi ??? rank mpi benchmark ??
+<< " ms"<< endl; docker file file mpi container mpi mpi mpi ?? wordcount
+} mpi ??? cluster benchmark file ??? ??? rank benchmark ???
+std::vector<std::string> wdlst; ??? ?? docker count linux docker ??? file mpi ??? ?? rank wordcount ??
+ecs-hw-0002:2 merge large_file file linux mpi ??? ?? throughput ??? wordcount ??? ??? mpi parallel ???
+2.2 实验任务操作指导 3 mpi distributed node ?? ??? wordcount distributed container ???
+filenames.push_back(path + "/" + ptr->d_name); ??? file wordcount file container ?? docker file
+2.1.2 教学目标 file ?? split linux count ?? ?? large_file count hostfile mpi
+int _num = 0, num = 0; docker mpi throughput ?? wordcount cluster ??? large_file ??? ??? latency benchmark wordcount cluster hostfile merge ??
+if (counts.find(it->first) == counts.end()) docker ?? throughput container container hostfile rank merge node benchmark wordcount distributed process parallel container ??? throughput ???
+// split words large_file mpi container ??? ??? ?? latency wordcount
+res.push_back(std::make_pair(it->first, it->second)); process ??? mpi mpi ?? process throughput ?? ??? wordcount ?? large_file small_files ?? container wordcount
+for (int _i = 0; _i < num; _i++) words+=_words[_i]; benchmark ?? ??? large_file ?? count node
+<< (stop.tv_sec - start.tv_sec) * 1000.0 + docker ??? file split mpi ??? ?? ?? ?? ?? ?? rank wordcount throughput ??
+MPI的分布式计算原理及特点？ container rank node large_file ??? parallel rank merge count mpi ??? benchmark count docker ??? ??
+} ??? ??? container merge docker docker ?? mpi benchmark large_file docker parallel split wordcount ??
+*/ ?? ??? wordcount mpi process throughput file ?? rank
+} large_file benchmark wordcount file ?? ??? ?? process ?? split linux ??? mpi ?? file hostfile
+std::vector<std::string> &contentList) { wordcount split mpi throughput latency ??? ?? mpi
+counts[it->first] = it->second; linux count ??? wordcount container split ?? ??? mpi ??? file
+MPI_Recv(&_num, 1, MPI_INT, from, from, MPI_COMM_WORLD, &status); mpi docker file wordcount parallel wordcount docker linux ??? mpi count mpi mpi container distributed split
+{ split mpi wordcount merge ?? benchmark node cluster
+counts[*it] = 1; mpi hostfile ?? ?? parallel container count ?? merge parallel docker count merge container
+std::istream_iterator<std::string>()); ?? ?? latency wordcount ??? mpi ??? merge cluster linux linux ??? distributed ??? ???
+2.2.5 运行监测 hostfile ?? mpi ?? benchmark docker ??? ?? latency
+1.4 实验环境说明 linux small_files mpi ?? ?? process mpi parallel parallel parallel rank node ??? distributed ???
+void getFiles(string path, vector<string>& filenames) ?? file large_file docker large_file split file ??? mpi
+sudo ln –s /usr/local/openblas/lib/libopenblas.so /usr/lib/libopenblas.so ??? wordcount ?? ??? rank docker container
+缩略语 英文全称 中文全称 parallel ??? wordcount hostfile ?? latency ?? parallel large_file wordcount mpi
+int *counts_array; mpi node ??? rank ?? ?? latency wordcount linux linux process count mpi wordcount ?? merge
+执行以下命令，获取包（四台主机都执行） cluster process mpi ??? mpi file rank wordcount parallel ???
+vim ~/.bashrc ?? mpi large_file count process file throughput
+sendLocalCounts(id, id - _participants, counts); throughput node mpi ?? wordcount small_files count mpi split node ?? ??? ?? ???
+std::size_t _hs = std::hash<std::string>{}(*it); count wordcount mpi ??? ?? ?? mpi split
+int main(int argc, char *argv[]) { process ?? ?? hostfile mpi ??? ??
+void recvCounts(int from, int to, std::vector<pair<std::string, int>> &counts) { parallel ?? count wordcount ??? parallel parallel mpi ?? container split ?? hostfile ??
+if (rank == 0) { ?? wordcount ?? benchmark file rank
+delete _words; latency ?? benchmark ?? hostfile latency ?? node docker
+void sendLocalCounts(int from, int to, distributed wordcount throughput ?? ??? merge latency ??? parallel linux
+MPI_Send(counts_array, num, MPI_INT, to, from, MPI_COMM_WORLD); benchmark ??? wordcount ??? large_file large_file file large_file
+return contents; split ??? parallel merge linux process large_file wordcount cluster ??
+return re; count wordcount small_files file ??? count small_files count split mpi ??? hostfile node node mpi ??
+#include <math.h> mpi small_files rank ??? merge ?? file mpi split wordcount
+MPI_Comm_rank(MPI_COMM_WORLD, &rank); ?? mpi ??? ?? hostfile process ??? ?? throughput ???
+#include <cstring> throughput small_files ?? distributed node ?? container cluster ??
+re.push_back(tmp); ?? cluster ?? parallel large_file ?? merge ??? distributed docker throughput ??? parallel
+} parallel split parallel ??? wordcount ?? large_file file ??? ??? wordcount docker ???
+world large_file wordcount distributed mpi parallel large_file file ?? ??
+执行以下命令，建立主机配置文件（四台主机都执行） wordcount linux docker latency ??? count mpi
+} large_file split merge rank ??? wordcount container ??? docker merge distributed file mpi ???
+filenames.push_back(path + "/" + ptr->d_name); node node container cluster throughput file ?? cluster merge ??? file container mpi
+MPI_Send(&num, 1, MPI_INT, to, from, MPI_COMM_WORLD); file mpi ?? rank parallel wordcount file node
+for (auto it = counts.begin(); it != counts.end(); it++, i++) { hostfile ?? ?? ??? mpi file process cluster wordcount
+counts[it->first] = it->second; throughput wordcount docker distributed ??? throughput linux large_file split mpi mpi wordcount
+1.2 内容描述 2 process ?? rank node ?? ?? ?? distributed ?? throughput file
+mkdir –p project_file/big_file hostfile mpi cluster ?? ??? file ?? latency benchmark container merge throughput
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/openblas/lib wordcount docker small_files small_files throughput ?? wordcount distributed file node container cluster docker mpi benchmark ?? container node
+MPI_Recv(&_num, 1, MPI_INT, from, from, MPI_COMM_WORLD, &status); ??? ??? container ?? ??? mpi ?? split docker
+if(!(pDir = opendir(path.c_str()))){ throughput linux ??? ?? ?? ?? ??? parallel hostfile mpi throughput ??? split wordcount wordcount
+std::vector<std::string> &contentList) { ??? wordcount ??? mpi file small_files rank wordcount throughput ?? file wordcount ??? ??
+MPI_Comm_size(MPI_COMM_WORLD, &worldSize); small_files mpi wordcount benchmark hostfile ?? ?? benchmark file parallel node process
+if(!(pDir = opendir(path.c_str()))){ merge count node ?? linux mpi split file docker file ?? ??
+counts = temp; throughput small_files file mpi ?? container docker hostfile count ??? wordcount cluster
+(stop.tv_usec - start.tv_usec) / 1000.0 cluster wordcount process mpi hostfile cluster hostfile file throughput ??? benchmark mpi ?? parallel
+2.2.2 创建makefile ??? wordcount rank ??? mpi ??? ?? throughput ??? docker file wordcount ??? ??
+if (id >= _participants && id < participants) { parallel ?? throughput container file merge ??
+auto content = readFile(small_files[i]); node mpi count ??? throughput linux split ?? ??? ?? rank rank
+MPI_Send(_words, num, MPI_CHAR, to, from, MPI_COMM_WORLD); parallel process container ?? rank wordcount docker mpi ??? small_files
+if (_num) { count ??? mpi ?? benchmark ?? ??? split wordcount
+2.2.1 创建WordCount源码 3 latency rank throughput file ?? ?? ?? parallel ??? mpi ?? file
+} ??? throughput ??? hostfile file ??? small_files file hostfile linux distributed mpi file mpi benchmark wordcount rank
+ 每套实验环境可供1名学员上机操作。 ?? wordcount latency cluster benchmark wordcount wordcount
+for (auto it = counts.begin(); it != counts.end(); it++) { hostfile file wordcount hostfile linux parallel throughput throughput hostfile ???
+#include <stdlib.h> parallel mpi ??? file ??? ?? ?? mpi count hostfile file large_file wordcount ???
+std::string words; cluster file ??? mpi ?? rank wordcount ??
+world ??? wordcount mpi ??? large_file ?? ?? wordcount mpi cluster mpi node linux ??
+std::vector<std::string> word_vec = split(words); latency split ?? docker docker file mpi wordcount ?? docker ??
+} ??? mpi ?? file ?? wordcount process mpi ?? ?? ??
+} small_files ??? distributed ??? merge benchmark wordcount ??? large_file ??
+words.copy(_words, num); ??? latency container throughput ?? wordcount wordcount distributed throughput file distributed split container docker mpi docker latency ???
+缩略语 英文全称 中文全称 mpi wordcount process ?? ??? linux hostfile
+<< " ms"<< endl; ?? ??? count file ??? wordcount distributed ?? process file split ???
+} ?? small_files wordcount latency rank distributed mpi file wordcount
+<< (stop.tv_sec - start.tv_sec) * 1000.0 + ?? ?? wordcount hostfile throughput ??? wordcount parallel count latency file mpi
+in.seekg(0); linux file parallel ??? node docker ?? ??? ??? wordcount ?? mpi linux ??? benchmark
+int *counts_array = new int[num]; cluster ??? file file throughput docker container ??? ?? mpi ?? split container
+std::vector<std::string> getWords( mpi small_files wordcount file benchmark container node ??? wordcount ?? process ?? benchmark ?? distributed throughput mpi
+ecs-hw-0002:2 ??? ??? ??? mpi large_file wordcount benchmark split file ?? mpi rank wordcount ??
+2.1.1 关于本实验 mpi ??? split large_file ??? distributed wordcount file parallel
+} container ??? node file latency cluster ??? ?? ??
+std::vector<std::string> ret((std::istream_iterator<std::string>(buffer)), ?? mpi small_files benchmark ??? ?? container wordcount
+return 0; wordcount distributed ?? hostfile ??? mpi mpi ??? parallel mpi distributed file file file ??
+1.4 实验环境说明 2 small_files cluster mpi ??? rank docker node rank linux process ??? wordcount
+gettimeofday(&stop, NULL); ?? split latency rank split container split ?? latency
+if (counts.find(it->first) == counts.end()) mpi wordcount wordcount cluster rank hostfile ??? ??
+int rank; rank process ??? hostfile latency large_file mpi distributed
+} ?? file docker linux small_files docker process hostfile ?? mpi
+DIR *pDir; ??? cluster latency small_files ??? ??? count wordcount process node parallel
+hello mpi parallel mpi cluster merge file container parallel rank split wordcount latency
+*/ ??? ?? node parallel mpi ?? wordcount latency
+mpirun --hostfile hostfile -np ${2} ./wordcount linux ??? mpi mpi large_file benchmark file ?? ?? wordcount ?? container throughput
+if (num) { ??? ?? ?? throughput wordcount ?? count file ?? ??
+int main(int argc, char *argv[]) { merge mpi process rank mpi ??? rank ??? split
+world process ?? hostfile mpi benchmark split
+export CPLUS _INCLUDE_PATH=$CPLUS_INCLUDE_PATH: /usr/local/openblas/include ?? wordcount ?? ?? file merge wordcount ??
+#include <sstream> large_file rank docker hostfile mpi docker ??? wordcount benchmark parallel latency small_files
+} mpi small_files cluster wordcount count ?? throughput wordcount mpi ?? ??? ??
+} process ?? benchmark parallel ??? parallel ??? count ?? ??? wordcount container ??
+treeMerge(rank, worldSize, counts); cluster ?? ?? latency docker process process merge distributed mpi latency ?? ???
+counts[it->first] += it->second; cluster parallel mpi process small_files ?? benchmark parallel ?? wordcount wordcount distributed cluster ?? latency
+LDFLAGS = -lopenblas ?? process container parallel ??? docker distributed ?? file wordcount node ?? ???
+vim wordcount.cpp rank large_file wordcount distributed ?? merge file parallel distributed parallel merge ?? file merge
+2.2 实验任务操作指导 mpi throughput ??? process rank split
+1.4 实验环境说明 2 latency hostfile large_file latency linux wordcount ?? ??? ?? ??? split hostfile ?? mpi
+hello mpi parallel cluster ??? cluster ?? ?? ??? ?? wordcount ??? mpi
+/* node ?? ??? mpi distributed docker ??? count benchmark ??? rank small_files split cluster ?? ?? split
+ 具备基本的Linux命令能力； node mpi mpi large_file node ??? benchmark wordcount file latency ?? ?? small_files file
+std::vector<pair<std::string, int>> temp; wordcount ??? file mpi ?? benchmark rank ??? parallel
+2.1.1 关于本实验 ?? wordcount file ??? distributed distributed ??? file ??? throughput wordcount ?? distributed
+if(!(pDir = opendir(path.c_str()))){ ??? mpi parallel small_files rank ?? ??? throughput benchmark ??? merge parallel linux mpi container
+执行以下命令，获取包（四台主机都执行） rank ??? throughput ?? ??? node distributed ??? docker wordcount large_file file distributed hostfile file
+all: wordcount count mpi linux rank file parallel ?? ??? hostfile ?? wordcount latency ?? wordcount ?? split
+2.2.1 创建WordCount源码 distributed rank parallel parallel wordcount count wordcount
+parallel processing cluster system architecture container orchestration linux wordcount small_files wordcount ?? mpi ?? wordcount
+1.1 简介 large_file ??? ??? split throughput ??? wordcount benchmark ??? ??? count split docker ??
+2.2 实验任务操作指导 benchmark file merge parallel ??? mpi ?? process wordcount throughput ?? ??? cluster
+int num = counts.size(); merge container count ??? ??? node wordcount ??? ??? cluster ?? parallel
+int i = 0; ?? rank large_file mpi cluster latency large_file ???
+mpirun --hostfile hostfile -np ${2} ./wordcount mpi file ?? ??? hostfile ?? ??? ??? file file distributed docker ??
+sudo ln –s /usr/local/openblas/lib/libopenblas.so /usr/lib/libopenblas.so ?? ??? large_file small_files file cluster docker
+test ??? docker ?? ?? benchmark large_file large_file ?? split ??? linux large_file ??? ??? ??? ??? wordcount file ??? mpi
+for (auto it = contentList.begin(); it != contentList.end(); it++) { rank distributed count cluster linux rank container wordcount file ??? small_files mpi
+ 华为鲲鹏云主机、openEuler 20.03操作系统或其它Linux； docker rank ?? ??? mpi ??? file ?? wordcount ?? throughput rank process ??? linux
+} ??? docker ?? wordcount file ??? large_file wordcount file ??? ??? parallel mpi large_file ??? file small_files
+if (num) { parallel wordcount mpi file linux ?? file hostfile latency
+} mpi large_file ??? distributed benchmark container docker ??? ??? count ?? ?? docker wordcount ??? latency linux
+return 0; docker distributed process file ?? distributed ??? benchmark benchmark process container linux ??? ?? ???
+mpi ?? linux ??? distributed rank ?? mpi ?? distributed large_file ?? docker docker ?? ??
+3 缩略语表 13 wordcount merge large_file ?? file linux mpi split distributed
+1.3 读者知识背景 ?? ?? split node file mpi ??? wordcount linux
+3 缩略语表 ??? ?? mpi ??? count benchmark throughput parallel cluster parallel ?? mpi
+// } process ?? ??? hostfile wordcount ??? large_file process process ??? merge linux wordcount parallel mpi
+delete counts_array; cluster hostfile ??? cluster small_files mpi wordcount
+2.1.1 关于本实验 rank file ?? merge ?? ?? rank ??? ?? large_file mpi small_files latency wordcount ?? parallel
+2.1 实验介绍 ?? wordcount hostfile file ??? mpi ?? large_file ??? latency
+std::string words; mpi file wordcount ??? ??? rank file wordcount benchmark docker linux ?? ???
+std::vector<std::string> getWords( wordcount ?? ??? split ?? ?? ?? large_file large_file merge distributed ?? ?? file mpi
+counts_array[i] = it->second; wordcount merge distributed linux ??? docker file split ??? hostfile mpi split container wordcount rank
+} ?? parallel cluster latency ?? wordcount file ??? benchmark ??? ?? file count hostfile ???
+#include <dirent.h> ??? cluster ??? wordcount mpi ??? rank split node hostfile
+} parallel ??? node linux mpi distributed ??? file
+} mpi docker distributed ??? linux file hostfile node ?? linux benchmark process wordcount
+num = words.length(); ?? file wordcount large_file wordcount node small_files parallel mpi parallel cluster
+gettimeofday(&start, NULL); ?? benchmark ?? container ??? ??? wordcount ?? split ?? small_files merge ?? file
+#include <stdlib.h> parallel ?? ??? wordcount ??? benchmark docker split latency
+} process rank merge ?? parallel wordcount node split mpi latency mpi
+} ?? small_files ?? process cluster file
+1.2 内容描述 throughput ?? benchmark ?? wordcount file mpi
+} file hostfile ??? benchmark hostfile ?? mpi ??? merge hostfile
+1.4 实验环境说明 throughput cluster large_file mpi ?? file parallel ??? split wordcount ??? container small_files parallel process
+2、4、6、8数字表示启动处理的进程数量。 mpi process hostfile ?? merge ??? wordcount
+} docker wordcount ??? latency ?? large_file wordcount large_file file linux cluster ??? mpi wordcount
+if (int(_hs % worldSize) == rank) { file throughput latency container split parallel distributed distributed ?? count ?? mpi split rank benchmark
+tar -zxvf v0.3.8.tar.gz && cd OpenBLAS-0.3.8 small_files mpi ??? count throughput ??? throughput benchmark merge ?? rank merge
+<< (stop.tv_sec - start.tv_sec) * 1000.0 + large_file linux file ?? wordcount wordcount ??? docker process ?? mpi rank
+2.2.4 建立主机配置文件 ??? hostfile ?? ?? ?? parallel mpi file ?? docker split wordcount hostfile hostfile split hostfile process
+执行以下命令，创建WordCount源码wordcount.cpp（四台主机都执行） rank ?? ?? node node cluster mpi small_files count wordcount ??? distributed ??? count ??? distributed
+} file wordcount parallel ?? wordcount node ??? ?? count mpi latency
+int worldSize; mpi merge ?? large_file ?? ??? process ??? mpi ??? process
+sudo chmod –R 777 /usr/local/openblas/ parallel ?? file linux mpi ??? small_files file
+std::ifstream in(filename); file ?? ?? linux ?? file mpi ??? cluster large_file wordcount
+std::vector<std::string> getWords( process parallel mpi ?? throughput file split
+缩略语 英文全称 中文全称 ?? node ??? node distributed merge parallel mpi ??
+std::string content = (*it); merge ??? distributed count ?? mpi
+temp = mergeCounts(_counts, counts); process ?? file ?? parallel wordcount cluster mpi
+struct timeval start, stop; docker ??? parallel throughput parallel mpi throughput hostfile ?? rank node docker latency
+1.1 简介 2 mpi linux large_file container parallel count linux throughput parallel merge ??? ??? ??? parallel
+return 0; wordcount latency linux container ?? ??? merge ?? linux
+执行以下命令，进行编译（四台主机都执行） ??? mpi ??? count process large_file parallel linux wordcount benchmark merge benchmark rank ??? distributed file
+MPI_Send(&num, 1, MPI_INT, to, from, MPI_COMM_WORLD); small_files ?? split mpi parallel linux
+std::vector<std::string> getWords( wordcount container ?? throughput ?? mpi ??? count ??? ?? throughput mpi ??? container
+1.1 简介 latency wordcount split hostfile container mpi large_file throughput
+3 缩略语表 13 ?? ?? ??? hostfile merge cluster latency ?? merge ?? hostfile rank
+for (auto it = countListB.begin(); it != countListB.end(); it++) { ?? container rank wordcount merge parallel small_files node ???
+mkdir –p project_file/big_file file count ??? file mpi split file ??? process
+2.2 实验任务操作指导 wordcount ??? ?? throughput distributed ?? small_files rank process hostfile file mpi cluster rank throughput
+void treeMerge(int id, int worldSize, ?? ??? small_files merge file ?? wordcount mpi split hostfile file cluster latency wordcount ??
+std::cout << it->first << " : " << it->second << endl; file mpi wordcount ??? ??? distributed hostfile mpi ??? mpi
+分别执行以下命令，查看wordcount运行结果（只需要在ecs-hw-0001上执行） mpi docker process wordcount ?? count ?? latency ??? ?? ?? small_files ???
+test docker container ??? ?? mpi large_file mpi count file split ?? ?? ?? container mpi wordcount ??? process rank ???
+return ret; ??? ??? wordcount ??? ?? ??? small_files wordcount large_file file ?? node large_file ??? container split
+2.1.2 教学目标 3 rank ?? mpi wordcount docker latency container ??
+in.seekg(0); mpi parallel file node linux process ??? wordcount rank node distributed wordcount ??
+make node process mpi ?? file count latency merge throughput ?? linux file docker ??
+1.1 简介 parallel benchmark mpi benchmark ??? ?? ?? large_file file process mpi throughput ??? distributed
+return re; ?? parallel ??? ??? throughput linux ?? mpi distributed node
+} wordcount small_files file mpi docker ?? distributed small_files wordcount
+WordCount算法实验手册 docker distributed ?? throughput benchmark mpi mpi hostfile distributed benchmark benchmark ?? docker ?? file
+container orchestration merge ??? latency ?? mpi split benchmark ?? ??? wordcount process
+ 华为鲲鹏云主机、openEuler 20.03操作系统或其它Linux； hostfile ?? mpi ?? ??? hostfile wordcount parallel latency file ?? ??? ??? split
+wordList = split(concat_content); large_file benchmark ?? process file wordcount distributed distributed
+${CC} ${CCFLAGS} wordcount.cpp -o wordcount ${LDFLAGS} node large_file file mpi ??? wordcount small_files distributed ?? split
+while (participants > 1) { ??? docker split ?? rank rank merge mpi distributed parallel ??? split docker file
+res.push_back(std::make_pair(it->first, it->second)); mpi wordcount ??? throughput merge latency hostfile large_file
+mpi file count mpi ??? cluster ??? ??? file ??? ?? wordcount split
+3 缩略语表 13 ??? process parallel ??? rank docker split wordcount mpi
+return res; mpi count ?? node large_file ?? wordcount node wordcount docker
+/* linux linux mpi parallel ?? count docker ?? count rank large_file
+MPI_Status status; file file ?? process ??? distributed ??? parallel ??? ??? ??? process split ?? wordcount merge benchmark ??? linux
+if (_num) { latency rank latency ??? file mpi benchmark ??? file ?? distributed container ?? distributed ??
+rm wordcount ?? count wordcount merge docker count count process wordcount process linux ?? wordcount
+re.push_back(tmp); docker ??? ?? ?? ??? ??? file small_files wordcount file file throughput node split mpi throughput cluster
+return; file ?? ?? large_file ??? process wordcount mpi ?? large_file ??? ?? hostfile ?? ???
+res.push_back(std::make_pair(it->first, it->second)); mpi ??? ??? linux process wordcount process distributed ?? ??? distributed wordcount latency parallel node
+{ latency distributed file docker merge ??? large_file throughput ?? file large_file
+// for (auto it = counts.begin(); it != counts.end(); it++) { linux linux benchmark benchmark parallel wordcount container
+*/ ?? ??? container benchmark process node ?? container ??? count wordcount ?? ?? mpi ???
+num = words.length(); ??? wordcount mpi small_files benchmark wordcount ?? hostfile docker rank ???
+for (auto it = _small_files.begin(); it!= _small_files.end(); it++) { ?? docker wordcount container linux rank mpi mpi
+} linux count file rank latency container split ??? linux container hostfile file ??
+counts[it->first] = it->second; ?? ?? file ?? mpi ??? linux
+MPI_Recv(&num, 1, MPI_INT, from, from, MPI_COMM_WORLD, &status); hostfile throughput file ??? large_file ??
+#include <unordered_map> ??? ?? throughput container ?? wordcount cluster benchmark mpi
+} split docker small_files rank ?? docker rank hostfile large_file linux ?? small_files ?? throughput mpi cluster
+2.2.5 运行监测 11 docker ??? parallel mpi ?? parallel ?? wordcount benchmark ?? linux process ?? linux ?? wordcount
+2.3 思考题及答案 parallel small_files latency mpi wordcount split ?? parallel parallel ??? rank
+2.2.1 创建WordCount源码 count throughput split ??? benchmark merge ??? file ??? node wordcount process
+ecs-hw-0004:2 file large_file distributed docker wordcount distributed ?? ??? throughput large_file file small_files docker ???
+int worldSize; process ?? file count ?? process ??? ?? latency parallel docker process ?? ??
+#include <dirent.h> ??? wordcount benchmark mpi latency ?? ?? ??? mpi hostfile benchmark file latency
+words.copy(_words, num); mpi ?? ?? linux wordcount ?? docker ??? file file docker distributed file cluster throughput rank
+return res; ?? mpi latency ?? large_file wordcount latency ??? hostfile merge
+1.1 简介 2 ?? ?? mpi large_file ?? benchmark small_files wordcount ?? ?? parallel
+mkdir /home/zhangsan/wordcount ?? distributed wordcount ?? ?? distributed process mpi ?? file benchmark linux linux
+??? ??? ???? ???? ?? ?? ?? ?? ?? mpi mpi ??? ?? ?? docker cluster file ?? ??? ???
+MPI_Init(&argc, &argv); ?? parallel node ?? large_file ??? wordcount container
+// re.push_back(wordList[i]); file ?? file ?? linux ??? docker count ??? wordcount mpi
+1.2 内容描述 2 wordcount latency wordcount linux distributed docker ?? count large_file mpi split
+words.copy(_words, num); mpi node ?? ??? merge split mpi parallel parallel
+执行以下命令，进行编译（四台主机都执行） rank wordcount parallel ?? latency linux ??? large_file parallel ???
+counts.push_back(std::make_pair(word_vec[i], counts_array[i])); ??? ?? ??? ??? throughput ?? wordcount wordcount file mpi benchmark latency mpi ?? ??? parallel
+MPI process rank worldSize treeMerge countWords getWords distributed reduction count count ??? ?? mpi benchmark rank file ?? parallel wordcount wordcount
+} ?? rank file ?? wordcount count distributed process
+std::vector<pair<std::string, int>> countWords( benchmark ?? ?? rank count count ?? container ?? mpi wordcount ??? mpi ???
+return re; split ?? small_files benchmark ??? mpi ??? wordcount wordcount docker file benchmark merge ??? ?? mpi ??
+return contents; merge node benchmark ??? mpi file split parallel wordcount ???
+wordcount: wordcount.cpp benchmark container mpi wordcount throughput split merge large_file ??? node wordcount
+std::vector<pair<std::string, int>> &counts) { ?? cluster benchmark node throughput file container process mpi linux ??? container node throughput small_files ??? file ??
+void sendLocalCounts(int from, int to, docker throughput process latency file process hostfile container wordcount ?? ?? latency latency ?? mpi linux
+char *_words = new char[num]; wordcount parallel ?? cluster hostfile ??? wordcount mpi ?? large_file file ?? distributed
+} ??? node distributed docker ??? ?? parallel file mpi node ?? rank mpi ?? ??
+mkdir –p project_file/big_file hostfile docker throughput merge wordcount container hostfile process
+gettimeofday(&start, NULL); parallel split rank file ?? ?? ?? ??? cluster file container
+} ??? wordcount ??? ?? ?? linux parallel ??? parallel split hostfile process mpi ??? large_file
+执行以下命令，创建WordCount源码wordcount.cpp（四台主机都执行） wordcount ?? container node large_file file parallel mpi distributed split ??? docker ?? ?? wordcount file
+// std::cout << it->first << " : " << it->second << endl; split ??? split ??? parallel wordcount ?? ??? node ?? count container ?? mpi latency ???
+MPI的分布式计算原理及特点？ wordcount ?? file distributed benchmark process ??? cluster wordcount linux ??? split distributed
+std::vector<std::string> _small_files, small_files; ?? count wordcount mpi small_files rank latency file ?? ?? mpi ??? split merge ?? wordcount
+fi ??? count file process mpi small_files benchmark wordcount cluster cluster
+return res; ??? hostfile large_file wordcount mpi count ??
+return res; latency mpi docker throughput process container merge
+words += it->first; process wordcount ??? throughput hostfile parallel ??? process merge wordcount hostfile benchmark parallel count
+hello test world container cluster linux ??? ?? throughput mpi mpi ?? file rank count file count wordcount cluster container
+} parallel wordcount docker file process ?? benchmark linux mpi
+2 WordCount实验 file mpi parallel large_file ?? ??? latency parallel node node merge container ?? ?? process mpi
+2.2.3 进行编译 10 process ??? ??? latency file mpi wordcount benchmark
+delete _words; rank ?? split hostfile ?? container docker linux file parallel process docker wordcount mpi ??
+make -j2 linux wordcount docker large_file file container ???
+auto counts = countWords(wdlst); benchmark ?? ?? rank cluster process wordcount large_file ?? mpi
+3 缩略语表 linux container ??? distributed file wordcount hostfile throughput ??? ?? ??? ??
+ 华为鲲鹏云主机、openEuler 20.03操作系统或其它Linux； wordcount node hostfile parallel rank benchmark throughput mpi rank distributed file ?? process ??? small_files
+hello mpi parallel linux process parallel file node container latency split process latency ??? ?? large_file parallel linux ??
+std::vector<pair<std::string, int>> &counts) { ?? latency latency container ??? process distributed file small_files wordcount mpi latency rank distributed
+counts.push_back(std::make_pair(word_vec[i], counts_array[i])); file container node linux wordcount ?? mpi benchmark parallel small_files file parallel small_files
+else ?? wordcount process large_file container hostfile ??? benchmark process container distributed rank ???
+auto content = readFile(big_file); ??? linux count ?? ??
+${CC} ${CCFLAGS} wordcount.cpp -o wordcount ${LDFLAGS} linux ?? mpi ?? cluster count small_files file ??? ??? distributed wordcount
+treeMerge(rank, worldSize, counts); large_file wordcount rank hostfile file process mpi wordcount docker file mpi ?? latency ?? large_file node large_file ???
+<< (stop.tv_sec - start.tv_sec) * 1000.0 + large_file latency split parallel rank mpi ??? ??? split ?? distributed ??? ??? ??? ??
+words.copy(_words, num); ??? file distributed ??? ?? docker ?? container mpi linux ?? distributed linux hostfile
+/* ?? mpi large_file linux merge hostfile wordcount
+1.1 简介 2 large_file ??? small_files mpi wordcount count linux ??
+1.3 读者知识背景 2 merge ?? benchmark parallel node wordcount mpi node parallel container rank split ??? benchmark split
+return res; ??? ??? node parallel file ?? cluster wordcount ??? docker ?? container file mpi
+} ?? ??? ??? mpi ?? file mpi file wordcount node
+for (auto it = wordList.begin(); it != wordList.end(); it++) { split mpi wordcount ??? ??? ??? benchmark container
+words += " "; docker linux mpi process latency split mpi node ??
+words.copy(_words, num); mpi ??? split container ?? ??? mpi mpi throughput benchmark latency throughput file wordcount
+return contents; throughput large_file benchmark ??? small_files merge process file
+} file benchmark rank distributed mpi ??? hostfile container throughput node node large_file latency split
+添加内容如下： node process ??? ?? container distributed process ??? linux parallel container rank ??? ??
+ 每套实验环境可供1名学员上机操作。 merge ??? ?? ??? merge docker wordcount ?? benchmark mpi file count ?? ??? ?? ??? cluster
+parallel processing file ??? parallel ?? linux linux throughput count ??? wordcount mpi
+// do the word count ?? small_files distributed merge ??? throughput latency ?? mpi mpi small_files large_file file
+MPI_Init(&argc, &argv); ?? merge ?? throughput file ??? wordcount split ??? process ?? ?? ?? distributed mpi ??
+本课程为并行计算基础课程，为了更好地掌握本书内容，阅读本书的读者应首先具备以下基本条件： mpi rank ?? wordcount count latency small_files process throughput file merge distributed ?? ??? wordcount ???
+ 具备基本的Linux命令能力； wordcount ?? count docker ??? mpi large_file node latency cluster ??? file ??
+2.2.3 进行编译 10 mpi split file rank ??? linux ?? ??
+执行以下命令，完成安装（四台主机都执行） merge ?? count ??? benchmark wordcount ???
+代码内容如下： merge ??? small_files node mpi rank linux file ??? docker cluster node
+participants = _participants; rank split ?? mpi ??? ?? hostfile ?? split merge merge wordcount
+} latency mpi mpi wordcount ??? count ??? file
+2.1.1 关于本实验 rank parallel mpi ??? node wordcount wordcount ?? process parallel count rank ?? file file wordcount file
+// if (rank == 0) { node rank count file wordcount docker docker mpi throughput ?? split ??? ?? ?? cluster ??? docker
+hello world test merge mpi ??? mpi ??? ??? latency wordcount merge distributed count container large_file process ??? benchmark ??? ??? benchmark
+small_files.push_back(*it); benchmark mpi large_file wordcount ?? ?? distributed parallel ??? latency
+int participants = worldSize; container benchmark ??? ??? mpi ??? benchmark wordcount ?? ??? ??? file
+std::vector<std::string> wordList; large_file wordcount container ?? mpi ??? ???
+auto content = readFile(big_file); count benchmark file hostfile parallel ?? mpi mpi small_files ??? process benchmark linux ??? throughput large_file wordcount
+执行以下命令，使环境变量均生效（四台主机都执行） file merge parallel linux linux split wordcount ?? process distributed benchmark ?? rank process
+// } split file node count parallel latency wordcount ??? small_files mpi throughput distributed latency cluster
+MPI_Send(&num, 1, MPI_INT, to, from, MPI_COMM_WORLD); mpi ?? distributed docker ?? distributed node small_files cluster large_file ??? docker wordcount merge mpi small_files file docker mpi ??
+bash run.sh wordcount 8 ??? ??? docker rank mpi merge container ??? ?? wordcount hostfile mpi
+2.2.4 建立主机配置文件 11 wordcount merge wordcount ?? ?? latency ??
+// std::cout << it->first << " : " << it->second << endl; ?? ??? parallel mpi wordcount cluster count hostfile rank rank
+num = words.length(); mpi parallel cluster file ?? count cluster ?? small_files
+#include <stdlib.h> process mpi file ??? wordcount merge wordcount distributed ?? rank
+make ?? wordcount distributed distributed cluster split mpi large_file ??? ?? ?? ?? ?? ?? merge merge
+2.2.4 建立主机配置文件 11 ??? distributed parallel file mpi rank
+while((ptr = readdir(pDir))!=0) { benchmark ??? split throughput rank wordcount file mpi large_file distributed
+MPI_Recv(&_num, 1, MPI_INT, from, from, MPI_COMM_WORLD, &status); distributed ??? mpi ??? ?? ?? ?? large_file ?? throughput latency ???
+MPI_Recv(counts_array, _num, MPI_INT, from, from, MPI_COMM_WORLD, &status); parallel mpi linux wordcount count ??? file ?? merge ?? throughput latency mpi wordcount
+auto content = readFile(small_files[i]); file ??? cluster ?? wordcount process ?? latency container docker mpi ??? split docker ?? ?? split throughput rank distributed
+std::vector<std::string> _small_files, small_files; mpi ??? throughput split wordcount linux ?? large_file docker merge cluster ??
+std::vector<pair<std::string, int>> _counts; ?? file small_files wordcount mpi ??? hostfile mpi wordcount cluster throughput process parallel large_file linux parallel
+} split distributed file split file docker hostfile mpi ?? docker merge mpi count cluster rank ???
+int num = counts.size(); mpi hostfile container count throughput mpi ??
+filenames.push_back(path + "/" + ptr->d_name); ?? process ?? wordcount ?? mpi mpi container ?? docker split file hostfile ??
+std::vector<std::string> _small_files, small_files; file file throughput small_files small_files wordcount ?? ??? split parallel ?? node count cluster
+if (rank == 0) { ?? ?? wordcount merge throughput mpi ??
+} distributed parallel split linux merge cluster ??? rank wordcount ?? merge
+if (i % worldsize) { ?? benchmark ?? ??? mpi cluster benchmark cluster throughput merge rank ?? file count wordcount distributed
+#include <sstream> wordcount throughput ??? throughput cluster mpi rank node hostfile small_files ??? docker
+1.2 内容描述 file ??? file cluster merge count container mpi cluster ??? ?? node wordcount
+2.1 实验介绍 3 linux file ?? ??? docker mpi small_files ?? merge ??? wordcount
+#include <fstream> docker cluster latency linux mpi wordcount ?? file
+struct timeval start, stop; distributed wordcount throughput file distributed merge ??? distributed mpi
+本实验指导书通过在华为鲲鹏上，编译运行WordCount程序。完成实验操作后，读者会掌握简单的程序编写，如WordCount中的getWords、countWords、treeMerge。 merge large_file count process parallel ??? small_files throughput count ??? container ??? wordcount parallel
+} docker process split wordcount file hostfile ??? mpi hostfile wordcount ?? ??? linux ??
+ 华为鲲鹏云主机、openEuler 20.03操作系统或其它Linux； split wordcount mpi ?? wordcount docker ?? ??? container ??? ??? ??? rank file
+for (auto it = contentList.begin(); it != contentList.end(); it++) { mpi mpi docker large_file file ?? large_file cluster benchmark distributed wordcount docker latency
+if (int(_hs % worldSize) == rank) { ?? merge file node wordcount process mpi cluster mpi ??? container linux wordcount
+1.3 读者知识背景 ?? parallel wordcount count node ??? split cluster ??? ??? rank large_file mpi file cluster throughput
+mpi cluster computing wordcount wordcount merge wordcount docker mpi ??? process file merge ??? ??? distributed wordcount file mpi
+} ?? ?? ??? ??? linux process linux ?? file file docker mpi hostfile count large_file
+<< " ms"<< endl; hostfile mpi parallel small_files wordcount ?? small_files ?? ??? latency ?? ??
+#include <unordered_map> ?? latency file ?? ??? linux file wordcount cluster mpi benchmark
+std::vector<std::string> getWords( ?? node container split mpi file count
+代码内容如下： node small_files process mpi mpi small_files parallel hostfile ?? container ??? file container small_files ?? latency distributed
+for (auto it = counts.begin(); it != counts.end(); it++) { file ?? docker ?? ??? parallel ?? container latency hostfile small_files hostfile process container
+if (id >= _participants && id < participants) { ??? ?? container throughput ?? container distributed small_files node mpi parallel large_file docker benchmark mpi ??
+} split container ?? ?? wordcount parallel merge small_files
+} else { ?? ??? wordcount ?? latency ??? mpi ?? throughput mpi ???
+wordList = split(concat_content); wordcount docker rank count ?? mpi hostfile ?? small_files file ?? ??? container process ?? docker
+distributed system architecture ?? ?? ??? parallel mpi ??? wordcount split
+treeMerge(rank, worldSize, counts); mpi ?? container file latency process split distributed
+// split words ?? ??? ?? throughput node throughput mpi ??
+std::istream_iterator<std::string>()); ?? large_file large_file merge wordcount ?? ?? large_file distributed ?? wordcount file small_files
+执行以下命令，获取包（四台主机都执行） file node process file ??? wordcount mpi hostfile
+all: wordcount linux benchmark hostfile docker container latency split cluster ??? rank large_file latency ???
+if(!(pDir = opendir(path.c_str()))){ large_file container ?? mpi file ??? count ??? process docker
+3 缩略语表 13 docker mpi ??? ?? ?? wordcount large_file ?? ?? ?? throughput count
+代码内容如下： count parallel container mpi latency ??? ???
+delete _words; node node hostfile mpi wordcount file ??? ??? ?? ?? merge ?? rank
+2 WordCount实验 large_file wordcount throughput ?? throughput ?? large_file ??? node large_file ?? ??
+export CPLUS _INCLUDE_PATH=$CPLUS_INCLUDE_PATH: /usr/local/openblas/include ??? large_file wordcount mpi parallel small_files merge ??? wordcount latency linux node file ??? merge parallel latency
+版本：1.0 ??? docker ?? ?? process hostfile process ?? small_files ?? container distributed file ?? ??? node
+counts[it->first] = it->second; distributed ?? file wordcount mpi ??? ??? small_files count cluster ??? ??? ?? ?? distributed ?? throughput file
+mpi cluster computing linux large_file rank rank ?? ??? mpi wordcount ?? ?? ??? latency
+void recvCounts(int from, int to, std::vector<pair<std::string, int>> &counts) { count merge ?? count mpi container wordcount split ??? ?? file large_file latency
+代码内容如下： ?? large_file docker rank ??? ?? file count wordcount count latency small_files docker node ??
+} node small_files mpi wordcount node process wordcount large_file merge
+for (auto it = counts.begin(); it != counts.end(); it++) { throughput node count latency wordcount hostfile wordcount ??? node ??? merge linux ??? ???
+num = words.length(); ?? throughput parallel distributed throughput file ??? mpi merge ?? distributed ?? ??? ??
+} split ?? mpi ?? node docker mpi latency latency
+添加下列内容 throughput mpi parallel docker process ?? wordcount benchmark process ???
+struct dirent* ptr; count ?? wordcount file docker linux mpi hostfile linux cluster cluster ??
+MPI_Barrier(MPI_COMM_WORLD); mpi process ??? split ??? ??? wordcount small_files ?? ?? ??? parallel ?? ?? ??
+if (num) { latency split parallel mpi ??? ??? file docker docker process benchmark distributed
+2.1.2 教学目标 ??? latency ??? wordcount ?? hostfile count latency ?? hostfile mpi wordcount parallel docker wordcount ??
+counts[*it] = 1; hostfile file docker wordcount ?? cluster hostfile throughput ?? ??? container
+cout << "word count: " ??? file cluster container ??? ?? ?? wordcount ?? benchmark docker file distributed latency merge ???
+#include <iterator> ?? benchmark docker wordcount ??? mpi benchmark distributed ?? ?? ?? ?? distributed
+docker ??? wordcount split distributed ?? ??? hostfile large_file mpi ??? large_file ?? ??
+执行以下命令，使环境变量均生效（四台主机都执行） node latency hostfile ?? parallel parallel mpi wordcount rank ???
+std::string content = (*it); mpi hostfile distributed ?? mpi ?? throughput parallel ?? mpi distributed large_file ??? ?? ?? split latency distributed
+std::vector<pair<std::string, int>> &countListA, file container ??? large_file ??? wordcount ??? mpi wordcount ???
+std::string content = (*it); container mpi ?? wordcount file container linux ?? large_file large_file ??
+char *_words; mpi ??? container wordcount node ?? merge small_files wordcount benchmark ?? rank distributed container ?? mpi
+mkdir –p project_file/big_file ?? ?? process large_file mpi ??? hostfile split wordcount node
+/* ??? hostfile ?? ??? node count cluster hostfile cluster ??? small_files large_file large_file
+// } mpi merge ?? ?? ?? split ??? wordcount mpi rank
+#include <map> distributed ?? linux split wordcount docker process node process distributed ?? throughput
+1.4 实验环境说明 2 ??? count merge ??? parallel count mpi mpi ??? ?? benchmark
+1.3 读者知识背景 ?? file throughput cluster mpi ??? docker ?? ??? ??? count linux ??? throughput split
+return ret; benchmark node ??? parallel latency node large_file count mpi cluster file process linux parallel
+#include <stdio.h> parallel file process ?? parallel wordcount wordcount mpi ??? wordcount
+执行以下命令，创建Makefile（四台主机都执行） file ?? mpi ?? ??? split ??? wordcount small_files ?? split file count
+2.2.3 进行编译 10 wordcount wordcount benchmark ?? file ?? latency wordcount latency
+in.seekg(0); wordcount ?? file container ??? wordcount distributed small_files throughput ???
+} ?? ??? mpi ?? throughput wordcount ??? ?? ?? split hostfile
+if(!(pDir = opendir(path.c_str()))){ wordcount file split merge merge ?? ?? ?? hostfile parallel small_files ?? large_file mpi
+} ??? ?? cluster mpi process count large_file parallel wordcount
+以下步骤均在ecs-hw-0001上，以zhangsan用户执行。 latency hostfile parallel ??? ??? ??? hostfile mpi process ?? ??
+/* file ??? process throughput ?? wordcount rank latency merge ?? ?? ??? count
+#include <cstring> wordcount docker file linux benchmark ?? ?? throughput hostfile mpi container
+make -j2 merge large_file ?? linux wordcount count file mpi cluster ??? cluster ??
+2.2.5 运行监测 11 hostfile ??? mpi merge count ?? docker latency ?? ?? ?? wordcount split
+实践7-高性能分布式计算实践 ?? ??? parallel file mpi wordcount ?? mpi
+std::vector<pair<std::string, int>> temp; merge small_files parallel benchmark ??? wordcount ?? hostfile ???
+/* container file ?? small_files mpi container file mpi benchmark
+cd /home/zhangsan/wordcount split ?? count ?? process ??? ?? cluster throughput ?? ?? mpi large_file docker merge parallel
+for (auto it = counts.begin(); it != counts.end(); it++, i++) { process linux node throughput rank distributed merge benchmark wordcount ???
+// if (rank == 0) { ??? benchmark container ?? linux ??? file mpi docker ?? linux mpi ??? ??? parallel cluster
+size_t len = in.tellg(); parallel hostfile hostfile container mpi wordcount mpi ??? cluster file mpi container split wordcount ??? ???
+Docker container node hostfile ssh mpirun OpenBLAS MPICH benchmark timing cluster ??? cluster latency mpi mpi ?? split wordcount ??? cluster throughput wordcount
+counts[*it] += 1; ?? wordcount ??? count cluster mpi container small_files
+} ?? mpi hostfile ?? ?? ?? ??? container node ?? wordcount ??? hostfile
+if(!(pDir = opendir(path.c_str()))){ ?? split ?? ??? mpi docker ??? large_file wordcount mpi file ??
+std::vector<pair<std::string, int>> countWords( ?? file ?? process mpi count
+hello container throughput mpi throughput latency distributed wordcount cluster distributed ?? mpi
+std::string content = (*it); rank wordcount process file ?? cluster node ???
+wdlst.push_back(content); merge wordcount parallel benchmark large_file latency docker ?? count ?? file ?? distributed file mpi ?? large_file ??
+void treeMerge(int id, int worldSize, small_files docker throughput count process ??? docker hostfile distributed ?? ?? large_file parallel parallel
+ 安装OpenBLAS-0.3.8.tar.gz； ?? ?? small_files latency benchmark throughput mpi ?? ?? ??? docker wordcount wordcount
+rm wordcount large_file split split mpi file docker docker node
+} wordcount rank distributed ?? ??? file parallel ?? split ?? ??? split file
+if (rank == 0) { latency mpi cluster small_files benchmark ?? ?? ?? ?? file node hostfile process docker mpi
+分别执行以下命令，查看wordcount运行结果（只需要在ecs-hw-0001上执行） container mpi ?? latency ?? distributed throughput distributed ?? process latency ?? ???
+执行以下命令，配置OpenBLAS环境（四台主机都执行） ?? merge wordcount throughput latency container file process merge distributed throughput mpi ??? latency
+res.push_back(std::make_pair(it->first, it->second)); ?? ??? latency rank ?? benchmark ??
+gettimeofday(&start, NULL); wordcount ??? cluster parallel mpi mpi file process split
+} docker ??? benchmark mpi benchmark ??? cluster ??? count
+void sendLocalCounts(int from, int to, linux parallel process throughput wordcount process ?? count file ??? wordcount ??? process rank latency
+} ??? distributed file ?? split wordcount ??
+struct timeval start, stop; ?? benchmark wordcount latency mpi mpi ??? ?? ?? count large_file ???
+void treeMerge(int id, int worldSize, ??? wordcount ?? wordcount container mpi small_files mpi file linux file distributed throughput
+if (strcmp(ptr->d_name, ".") != 0 && strcmp(ptr->d_name, "..") != 0){ small_files file ??? ?? ??? container hostfile linux cluster ?? docker rank ??? linux small_files mpi
+for (auto it = wordList.begin(); it != wordList.end(); it++) { wordcount hostfile benchmark mpi small_files ?? ?? mpi container count file
+while((ptr = readdir(pDir))!=0) { wordcount file node throughput distributed ?? ??? ??? mpi process ??? ?? node ??
+counts[*it] += 1; rank distributed split linux wordcount ??? count distributed merge node
+// } linux throughput split parallel split mpi large_file file rank latency merge wordcount count
+rm wordcount ?? wordcount mpi file split ??? wordcount ??? parallel ?? mpi rank parallel ?? ?? ??? file
+} ?? ?? wordcount container container linux distributed ?? parallel parallel ?? hostfile docker ??? ?? count
+in.seekg(0, std::ios::end); ??? distributed mpi node parallel ?? cluster
+using namespace std; hostfile ?? ?? mpi wordcount large_file large_file
+#include <unordered_map> docker ?? ??? ??? mpi large_file node parallel wordcount ??? ??? process wordcount
+test docker container ?? wordcount small_files benchmark ?? small_files count split mpi ?? ?? container benchmark hostfile mpi docker file
+// re.push_back(wordList[i]); distributed ?? split benchmark small_files cluster wordcount merge latency wordcount ?? distributed hostfile file split mpi node
+distributed system architecture wordcount ?? parallel ??? process file benchmark process node ??
+in.seekg(0); ??? merge container split node ?? benchmark ??? rank rank wordcount mpi latency linux linux
+int _participants = participants / 2 + (participants % 2 ? 1 : 0); latency distributed wordcount mpi wordcount latency wordcount node
+for (int _i = 0; _i < num; _i++) words+=_words[_i]; count ?? process split merge ?? ?? file node docker
+return re; cluster distributed cluster parallel ?? wordcount rank file
+std::vector<std::string> wdlst; mpi wordcount small_files docker linux split ??? ?? wordcount distributed cluster
+2.1.2 教学目标 3 ??? rank file mpi large_file ?? rank container ?? rank ?? hostfile ?? distributed wordcount benchmark
+WordCount算法实验手册 large_file large_file mpi node parallel docker ?? split wordcount benchmark parallel rank large_file wordcount wordcount wordcount
+} hostfile ?? ?? latency mpi wordcount benchmark merge split mpi ?? file
+gettimeofday(&stop, NULL); benchmark file cluster mpi ?? node large_file
+} rank container ??? distributed hostfile cluster ?? ??? merge ?? ??? mpi ??
+结果如下： ?? ?? ??? ?? distributed container container split container large_file mpi node benchmark file wordcount
+MPI_Barrier(MPI_COMM_WORLD); ?? process mpi large_file linux container ??? file ??? large_file cluster cluster
+world distributed computing latency ?? count ?? wordcount parallel small_files benchmark cluster linux ??
+if (i % worldsize) { count linux ?? rank container ?? ??? wordcount distributed ??
+执行以下命令，创建存放测试数据的目录（四台主机都执行） ?? latency rank rank cluster ??? wordcount ?? linux ?? ?? container docker latency throughput benchmark ?? wordcount mpi
+本课程为并行计算基础课程，为了更好地掌握本书内容，阅读本书的读者应首先具备以下基本条件： split file merge ??? file ?? wordcount mpi small_files cluster ??
+struct timeval start, stop; ??? file linux ??? split linux ?? process
+ 华为鲲鹏云主机、openEuler 20.03操作系统或其它Linux； linux count file ?? ?? rank parallel distributed split parallel mpi rank cluster rank
+sudo ln –s /usr/local/openblas/lib/libopenblas.so /usr/lib/libopenblas.so mpi mpi file ?? throughput wordcount mpi hostfile
+gettimeofday(&stop, NULL); benchmark ?? docker mpi ??? ??? ?? split latency ??? docker wordcount
+if (rank == 0) { docker distributed small_files wordcount ??? small_files process ?? file rank rank hostfile mpi count wordcount
+cd /home/zhangsan/wordcount ??? node count rank linux parallel ?? file ?? count split
+} parallel mpi merge ?? file small_files large_file process
+parallel processing latency ??? merge rank mpi merge file
+结果如下： mpi ??? ??? file ?? node wordcount ?? process
+} container process wordcount ?? ?? latency distributed ??? distributed
+gettimeofday(&start, NULL); ??? throughput split ?? wordcount large_file container mpi file ?? ???
+all: wordcount parallel ?? small_files merge parallel linux node merge wordcount parallel benchmark file ?? ???
+int num = counts.size(); wordcount ??? ??? latency ?? ??? ?? file node cluster wordcount ?? distributed linux
+clean: process node ?? benchmark mpi cluster mpi ??
+bash run.sh wordcount 6 wordcount parallel wordcount node linux parallel mpi node ??? ??? ?? ???
+counts_array = new int[_num]; count mpi ??? throughput split linux parallel file latency node hostfile ?? linux
+std::cout << it->first << " : " << it->second << endl; distributed mpi ??? ?? wordcount ??? container
+hello world test ?? ?? wordcount ?? merge file split container parallel throughput wordcount benchmark node ?? ???
+container orchestration file wordcount benchmark mpi merge ?? throughput split
+2.1 实验介绍 count ?? docker parallel throughput container wordcount benchmark wordcount parallel ??? mpi latency file benchmark docker mpi
+std::vector<std::string> _small_files, small_files; ??? mpi benchmark node ??? ?? hostfile ?? latency ?? rank wordcount node benchmark
+} count latency merge throughput file ?? mpi benchmark hostfile wordcount hostfile
+} hostfile parallel mpi container linux mpi ?? rank merge hostfile parallel
+1.1 简介 2 rank node rank ?? hostfile wordcount mpi ?? node rank docker
+std::vector<std::string> wdlst; linux ??? rank hostfile throughput mpi latency ?? ??? latency wordcount ??
+std::vector<std::string> wordList; ?? node ??? small_files distributed latency distributed hostfile split ??? latency ??? node file count small_files
+// do the word count wordcount mpi small_files ?? wordcount ???
+MPI_Recv(_words, num, MPI_CHAR, from, from, MPI_COMM_WORLD, &status); ?? hostfile mpi rank throughput node file docker ??? distributed merge
+2 WordCount实验 3 file throughput ??? ??? rank wordcount ??? split ??? mpi ??? hostfile ?? parallel linux parallel
+} merge ?? cluster ?? wordcount small_files mpi split process mpi
+1.3 读者知识背景 2 node merge mpi merge ?? rank mpi ?? count wordcount docker split large_file container
+counts[*it] += 1; mpi ?? benchmark wordcount ??? throughput benchmark container rank throughput ?? merge small_files process rank node wordcount
+counts[it->first] = it->second; ??? ?? cluster mpi container merge ?? wordcount throughput mpi
+} linux ?? ?? small_files ?? mpi ?? docker merge large_file benchmark wordcount docker ?? ??? small_files ??
+} ??? ?? throughput ?? small_files latency process count ??? split ?? file wordcount mpi ???
+world ??? docker mpi merge container ?? ??? hostfile ???
+ECS Elastic Cloud Server 弹性云服务器 ??? wordcount process merge split file linux mpi process distributed ??? count docker
+int i = 0; wordcount parallel parallel ??? node linux wordcount split small_files file linux file parallel
+2、4、6、8数字表示启动处理的进程数量。 split ??? ?? ??? docker file cluster split container mpi ???
+MPI的分布式计算原理及特点？ hostfile ?? file latency hostfile large_file ?? mpi split merge ??? split count benchmark
+return res; wordcount split rank split merge small_files rank file distributed small_files file mpi rank
+mkdir /home/zhangsan/wordcount file distributed container benchmark rank node wordcount parallel rank wordcount
+} ?? ?? file wordcount ??? mpi ?? ?? node split ?? ???
+counts[*it] = 1; ??? distributed distributed container parallel ?? mpi wordcount small_files distributed ?? ??? file large_file rank
+counts[*it] = 1; wordcount small_files ??? wordcount ??? ??? throughput node mpi benchmark ?? large_file
+int _num = 0, num = 0; throughput ??? node hostfile mpi rank wordcount file ?? docker merge file hostfile hostfile hostfile docker
+if (_num) { mpi throughput throughput ?? container ?? split mpi file rank ??? ?? ??? wordcount
+MPI_Recv(&num, 1, MPI_INT, from, from, MPI_COMM_WORLD, &status); ??? wordcount ?? ?? parallel ?? ??? hostfile ?? merge small_files ??? benchmark ???
+if (int(_hs % worldSize) == rank) { ??? ?? process throughput ?? wordcount throughput ??? cluster large_file container mpi ??? ?? rank
+} count docker ?? distributed rank mpi benchmark rank merge ?? wordcount benchmark ?? ??
+gettimeofday(&start, NULL); rank small_files rank rank ??? docker distributed wordcount ?? hostfile large_file wordcount count mpi
+2.3 思考题及答案 rank ?? large_file ?? cluster mpi parallel wordcount ?? throughput distributed mpi count docker count
+distributed system architecture ?? ?? file ?? distributed ?? parallel benchmark ?? wordcount benchmark ???
+for (int i = 0; i < _num; i++) { ?? node distributed process file rank distributed split mpi ??? wordcount latency split small_files wordcount ??
+MPI_Comm_rank(MPI_COMM_WORLD, &rank); file process parallel ??? process ?? latency mpi parallel
+#include <sys/time.h> container merge ?? latency small_files rank merge mpi ??? ?? wordcount ??? ?? ?? file throughput file
+void recvCounts(int from, int to, std::vector<pair<std::string, int>> &counts) { ?? container ??? parallel ??? file distributed mpi file benchmark file ??? wordcount latency
+#include <iostream> mpi throughput cluster docker throughput ?? linux
+container orchestration wordcount rank mpi process ??? ?? ?? file ??? parallel
+*/ ??? wordcount mpi ??? ?? latency process distributed split rank wordcount split mpi ?? split wordcount
+} file ?? ?? ??? ?? ??? process count wordcount count mpi split
+std::string small_file_folder = "./project_file/small_file/"; process benchmark file wordcount ?? ??? count split split file wordcount
+} wordcount ?? mpi cluster large_file rank ?? ??? ?? mpi wordcount ???
+#include "mpi.h" ?? ?? mpi count parallel ??? ??? latency container throughput node small_files small_files
+int *counts_array; throughput file wordcount ?? ?? parallel linux file ??? ??? distributed merge ???
+in.read(&contents[0], len); ??? parallel docker mpi rank mpi large_file wordcount wordcount throughput
+make mpi ?? node mpi mpi ?? file hostfile docker benchmark wordcount benchmark ??? ?? ??? throughput
+MPI_Status status; throughput distributed node ??? ?? mpi wordcount rank rank large_file ??
+} split small_files ?? cluster node ?? cluster hostfile ?? wordcount ?? ??? linux
+实践7-高性能分布式计算实践 latency parallel cluster container wordcount mpi ???
+if (_num) { ?? process mpi file cluster ?? hostfile ??? split merge distributed ???
+for (auto it = countListA.begin(); it != countListA.end(); it++) { ??? node count node ??? mpi mpi file benchmark ??? ??
+ 安装mpich-3.3.2.tar.gz； latency process wordcount ?? split ?? ?? ?? file node linux ?? rank node ???
+if (i % worldsize) { ??? mpi benchmark file ?? file rank small_files ??
+for (int i = 0 ; i < wordList.size(); i++) { merge docker rank wordcount small_files ?? mpi ?? latency
+ 安装OpenBLAS-0.3.8.tar.gz； ?? parallel ?? file mpi ??? docker node wordcount parallel
+实验说明：实验将提供两个文件夹，第一个文件夹包含100个小文件，第二文件夹包含一个大文件。请针对这两种情况分别实现WordCount算法，同时把结果打印到屏幕上。WordCount算法可分解为三步，分别为getWords 、countWords 、treeMerge。 docker file merge mpi latency wordcount ?? mpi process split process ?? small_files file
+sudo make PREFIX=/usr/local/openblas install ??? rank distributed process ?? ?? distributed docker parallel ?? ??? merge wordcount count docker
+std::cout << it->first << " : " << it->second << endl; ??? ?? throughput ?? merge split ?? ?? small_files ??? file cluster mpi ??? ??? file
+treeMerge(rank, worldSize, counts); cluster parallel cluster ?? ??? file mpi rank wordcount ??? ??? split container mpi
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/openblas/lib latency mpi ?? wordcount docker linux ?? file merge
+2.2.2 创建makefile ?? mpi container linux split linux rank node distributed wordcount distributed linux distributed
+hello split throughput throughput wordcount large_file count mpi throughput merge split ??? wordcount ??? wordcount
+gettimeofday(&start, NULL); node throughput ?? ??? file wordcount merge distributed container throughput ???
+recvCounts(id + _participants, id, _counts); latency linux throughput ?? ?? file parallel linux mpi node ??? large_file merge wordcount
+std::map<std::string, int> counts; mpi latency hostfile count ?? benchmark file
+*/ parallel node ?? ??? distributed ???
+if (id + _participants < participants) { docker hostfile process ?? container merge file ?? split count ?? wordcount ?? ???
+for (auto it = counts.begin(); it != counts.end(); it++) { small_files large_file mpi process process docker ?? file container ?? small_files benchmark mpi mpi latency
+in.seekg(0); ?? ?? wordcount ?? ??? mpi ?? linux split rank wordcount count distributed
+ 安装OpenBLAS-0.3.8.tar.gz； container ?? file count file parallel mpi benchmark ??? wordcount ?? container
+for (int _i = 0; _i < num; _i++) words+=_words[_i]; latency split throughput ?? rank process ??? process container ?? ?? mpi rank distributed
+while((ptr = readdir(pDir))!=0) { wordcount merge ??? ?? ??? process count ?? latency ?? ??? ??
+for (auto it = countListB.begin(); it != countListB.end(); it++) { mpi latency ?? docker file process wordcount split ?? parallel distributed
+tmp += " " + wordList[i]; wordcount merge wordcount small_files ??? merge process node split file parallel hostfile mpi ??? wordcount
+#include <dirent.h> docker hostfile throughput cluster wordcount ?? container latency file distributed ?? linux benchmark
+vim /home/zhangsan/wordcount/hostfile hostfile benchmark ?? parallel ?? mpi
+parallel processing ?? ?? parallel mpi large_file parallel wordcount large_file ???
+int rank; latency file ?? ?? file ??? ??? mpi split
+getFiles(small_file_folder, _small_files); ??? merge rank cluster ?? throughput
+1 课程a介绍 wordcount container wordcount cluster latency ?? distributed count hostfile ??? split mpi large_file small_files ??
+distributed system architecture node wordcount rank mpi ??? parallel file ??? parallel file
+return re; large_file ?? container distributed wordcount linux split ?? node mpi ??? rank linux process ???
+delete _words; mpi benchmark file file ?? docker file mpi split hostfile file ??
+std::ifstream in(filename); linux file distributed merge docker hostfile ??
+2.2.3 进行编译 10 container wordcount throughput node process ??? parallel small_files wordcount wordcount small_files ?? ???

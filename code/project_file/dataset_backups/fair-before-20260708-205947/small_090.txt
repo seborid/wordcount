@@ -1,0 +1,3 @@
+in.read(&contents[0], len);
+MPI_Recv(&_num, 1, MPI_INT, from, from, MPI_COMM_WORLD, &status);
+<< " ms"<< endl;

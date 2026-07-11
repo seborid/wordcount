@@ -1,0 +1,4 @@
+以下步骤均在ecs-hw-0001上，以zhangsan用户执行。
+}
+auto content = readFile(big_file);
+mpirun --hostfile hostfile -np ${2} ./wordcount
